@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIỀN DI SẢN VĂN HÓA VÀ GÌN GIỮ TRUYỀN THỐNG A LƯỚI — Thành Phố Huế</title>
+    <!-- Google Fonts hỗ trợ tiếng Việt sắc nét -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        heritage: {
+                            ivory: '#FFF9EE',
+                            cream: '#FDF1DC',
+                            vermilion: '#7A1318',
+                            crimson: '#A61C22',
+                            ruby: '#C81E27',
+                            gold: '#F5B82E',
+                            sun: '#FFD56B',
+                            emerald: '#0F4C3A',
+                            forest: '#17664F',
+                            obsidian: '#16100F',
+                            charcoal: '#241A18',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Dải hoa văn dệt cườm Zèng rực rỡ phân tách các phần */
+        .zeng-border-strip {
+            height: 28px;
+            width: 100%;
+            background: linear-gradient(90deg, #16100F 0%, #3D0B0E 50%, #16100F 100%);
+            background-image: url("data:image/svg+xml,%3Csvg width='96' height='28' viewBox='0 0 96 28' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='96' height='28' fill='%2316100F'/%3E%3Cpath d='M0 14 L12 2 L24 14 L12 26 Z' fill='%23C81E27' stroke='%23FFD56B' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='14' r='3' fill='%23FFF9EE'/%3E%3Cpath d='M24 14 L36 2 L48 14 L36 26 Z' fill='%230F4C3A' stroke='%23F5B82E' stroke-width='1.5'/%3E%3Ccircle cx='36' cy='14' r='2.6' fill='%23FFD56B'/%3E%3Cpath d='M48 14 L60 2 L72 14 L60 26 Z' fill='%23C81E27' stroke='%23FFF9EE' stroke-width='1.5'/%3E%3Ccircle cx='60' cy='14' r='3' fill='%23F5B82E'/%3E%3Cpath d='M72 14 L84 2 L96 14 L84 26 Z' fill='%23F5B82E' stroke='%23A61C22' stroke-width='1.5'/%3E%3Ccircle cx='84' cy='14' r='2.6' fill='%2316100F'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+            box-shadow: 0 4px 18px rgba(245, 184, 46, 0.35);
+        }
+
+        /* Khung ảnh viền thổ cẩm mạ vàng phát sáng */
+        .neon-brocade-frame {
+            position: relative;
+            border: 3px solid #F5B82E;
+            box-shadow: 0 20px 45px -10px rgba(122, 19, 24, 0.45), 0 0 18px rgba(245, 184, 46, 0.42);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+        .neon-brocade-frame:hover {
+            box-shadow: 0 25px 55px -10px rgba(200, 30, 39, 0.55), 0 0 26px rgba(255, 213, 107, 0.65);
+        }
+
+        /* Hiệu ứng đom đóm lễ hội bay */
+        @keyframes floatNeonSpark {
+            0% { transform: translateY(0) translateX(0) scale(0.75); opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 0.9; }
+            100% { transform: translateY(-180px) translateX(35px) scale(1.35); opacity: 0; }
+        }
+        .neon-spark {
+            position: absolute;
+            border-radius: 9999px;
+            background: radial-gradient(circle, #FFF9EE 0%, #FFD56B 55%, #F5B82E 100%);
+            box-shadow: 0 0 14px #FFD56B, 0 0 28px #F5B82E;
+            pointer-events: none;
+            animation: floatNeonSpark linear infinite;
+        }
+
+        /* Sóng âm khi đánh cồng chiêng */
+        @keyframes gongWave {
+            0% { transform: scale(0.85); opacity: 0.95; }
+            100% { transform: scale(2.1); opacity: 0; }
+        }
+        .gong-wave-ring {
+            animation: gongWave 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Thanh cuộn thổ cẩm */
+        ::-webkit-scrollbar { width: 9px; }
+        ::-webkit-scrollbar-track { background: #16100F; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #C81E27, #F5B82E); border-radius: 5px; }
+    </style>
+</head>
+<body class="bg-heritage-ivory text-heritage-obsidian dark:bg-heritage-obsidian dark:text-heritage-ivory font-sans antialiased transition-colors duration-300 selection:bg-heritage-ruby selection:text-white">
+
+    <!-- ==================== HEADER & THANH ĐIỀU HƯỚNG CỐ ĐỊNH ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-heritage-obsidian via-[#4A0B0E] to-heritage-obsidian backdrop-blur-md text-heritage-ivory border-b border-heritage-gold/55 shadow-2xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo & Tiêu đề dự án -->
+                <a href="#hero" class="flex items-center gap-3.5 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-heritage-ruby to-heritage-vermilion border-2 border-heritage-sun flex items-center justify-center shadow-lg group-hover:rotate-6 transition-transform shrink-0">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="#FFD56B" stroke-width="2.2"/>
+                            <path d="M16 7.5L24.5 16L16 24.5L7.5 16L16 7.5Z" fill="#FFF9EE" fill-opacity="0.25" stroke="#FFF9EE" stroke-width="1.5"/>
+                            <circle cx="16" cy="16" r="3.8" fill="#FFD56B"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-serif font-extrabold text-sm sm:text-base tracking-wide text-heritage-sun leading-tight">
+                            MIỀN DI SẢN A LƯỚI
+                        </span>
+                        <span class="block text-[11px] text-heritage-ivory/85 tracking-wider font-medium">
+                            Vùng Cao Đại Ngàn • Thành Phố Huế
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Thanh điều hướng các mục chính (Desktop) -->
+                <nav class="hidden xl:flex items-center space-x-3 text-xs font-bold">
+                    <a href="#phan-1-nha-dai" class="hover:text-heritage-sun transition-colors py-2 px-2.5 rounded-lg bg-white/5 border border-heritage-gold/20 flex items-center gap-1">
+                        <span class="text-amber-400">01</span> Nhà Dài
+                    </a>
+                    <a href="#phan-2-cong-chieng" class="hover:text-heritage-sun transition-colors py-2 px-2.5 rounded-lg bg-white/5 border border-heritage-gold/20 flex items-center gap-1">
+                        <span class="text-rose-400">02</span> Cồng Chiêng
+                    </a>
+                    <a href="#phan-3-zeng" class="hover:text-heritage-sun transition-colors py-2 px-2.5 rounded-lg bg-white/5 border border-heritage-gold/20 flex items-center gap-1">
+                        <span class="text-purple-400">03</span> Zèng Truyền Thống
+                    </a>
+                    <a href="#phan-4-du-lich-lich-su" class="hover:text-heritage-sun transition-colors py-2 px-2.5 rounded-lg bg-white/5 border border-heritage-gold/20 flex items-center gap-1">
+                        <span class="text-emerald-400">04</span> Du Lịch & Lịch Sử
+                    </a>
+                    <a href="#phan-5-trai-nghiem" class="hover:text-heritage-sun transition-colors py-2 px-2.5 rounded-lg bg-white/5 border border-heritage-gold/20 flex items-center gap-1">
+                        <span class="text-cyan-400">05</span> Trải Nghiệm
+                    </a>
+                </nav>
+
+                <!-- Nút Đổi Giao Diện & Khám Phá -->
+                <div class="hidden sm:flex items-center gap-2.5">
+                    <button id="themeToggle" aria-label="Đổi giao diện" class="p-2.5 rounded-xl bg-heritage-charcoal border border-heritage-gold/45 text-heritage-sun hover:bg-heritage-gold hover:text-heritage-obsidian transition-all">
+                        <i id="themeIcon" class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="#phan-5-trai-nghiem" class="px-4 py-2 rounded-xl bg-gradient-to-r from-heritage-gold to-heritage-sun hover:from-heritage-ruby hover:to-heritage-vermilion text-heritage-obsidian hover:text-white font-bold text-xs border border-heritage-sun transition-all shadow-lg flex items-center gap-1.5">
+                        <i class="fa-solid fa-compass"></i>
+                        <span>Trải Nghiệm</span>
+                    </a>
+                </div>
+
+                <!-- Nút Menu Mobile -->
+                <div class="flex items-center gap-2 xl:hidden">
+                    <button id="themeToggleMobile" aria-label="Đổi giao diện" class="p-2.5 rounded-xl bg-heritage-charcoal border border-heritage-gold/40 text-heritage-sun">
+                        <i id="themeIconMobile" class="fa-solid fa-moon"></i>
+                    </button>
+                    <button id="mobileMenuBtn" aria-label="Mở menu" class="p-2.5 rounded-xl bg-heritage-ruby text-white border border-heritage-sun/50">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-heritage-obsidian/98 border-t border-heritage-gold/30 px-4 pt-3 pb-5 space-y-2">
+            <a href="#phan-1-nha-dai" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-heritage-ruby/40 font-semibold text-amber-300">
+                Phần 01: Nhà Dài Truyền Thống
+            </a>
+            <a href="#phan-2-cong-chieng" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-heritage-ruby/40 font-semibold text-rose-300">
+                Phần 02: Văn Hóa Cồng Chiêng
+            </a>
+            <a href="#phan-3-zeng" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-heritage-ruby/40 font-semibold text-purple-300">
+                Phần 03: Zèng Truyền Thống A Lưới
+            </a>
+            <a href="#phan-4-du-lich-lich-su" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-heritage-ruby/40 font-semibold text-emerald-300">
+                Phần 04: Du Lịch Và Lịch Sử
+            </a>
+            <a href="#phan-5-trai-nghiem" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-heritage-ruby/40 font-semibold text-cyan-300">
+                Phần 05: Trải Nghiệm & Khám Phá Sâu
+            </a>
+        </div>
+        <div class="zeng-border-strip"></div>
+    </header>
+
+    <!-- ==================== TRANG CHỦ (HERO) — GHÉP 2 ẢNH BÌA FACEBOOK CHO ĐỀ TÀI ==================== -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-28 pb-16 bg-gradient-to-br from-[#16100F] via-[#661219] to-[#241614] text-heritage-ivory overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img id="heroBackdropImg"
+                 src="https://scontent.fdad3-9.fna.fbcdn.net/v/t39.30808-6/488647749_1164320259057703_525711435401918814_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1257&ctp=s2048x1257"
+                 onerror="this.src='https://khamphahue.com.vn/Portals/0/KhamPhaHue_ThiHTH/DuLichALuoi/KhamPhaHue_DuLichALuoi13.jpg'"
+                 alt="Trang bìa Miền Di Sản Văn Hóa và Gìn Giữ Truyền Thống A Lưới"
+                 class="w-full h-full object-cover opacity-40 transition-all duration-700">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#16100F]/95 via-[#6A1016]/80 to-[#16100F]/75"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#16100F] via-transparent to-[#16100F]/60"></div>
+            <div class="absolute -top-24 -right-24 w-[580px] h-[580px] rounded-full bg-heritage-gold/25 blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-0 left-1/4 w-[520px] h-[520px] rounded-full bg-heritage-ruby/35 blur-3xl pointer-events-none"></div>
+        </div>
+
+        <!-- Đom đóm lễ hội bay -->
+        <div id="heroSparksContainer" class="absolute inset-0 z-0 overflow-hidden pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-12">
+                <!-- Cột Trái: Tiêu đề & Giới thiệu đề tài -->
+                <div class="lg:col-span-7">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-heritage-ruby/95 to-[#3D0B0E] border border-heritage-sun/85 text-heritage-sun text-xs sm:text-sm font-bold uppercase tracking-widest mb-6 shadow-2xl backdrop-blur-md">
+                        <i class="fa-solid fa-sparkles text-heritage-sun"></i>
+                        <span>Cổng Thông Tin Đề Tài • A Lưới, Thành Phố Huế</span>
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-black leading-[1.12] text-white mb-6 drop-shadow-lg">
+                        MIỀN DI SẢN VĂN HÓA VÀ
+                        <span class="block text-transparent bg-clip-text bg-gradient-to-r from-heritage-sun via-heritage-gold to-amber-200 mt-2">
+                            GÌN GIỮ TRUYỀN THỐNG A LƯỚI
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-heritage-ivory/95 leading-relaxed mb-8 font-normal">
+                        Chào mừng bạn đến với trang web của riêng tôi! Nơi mọi người có thể truy cập vào để tìm hiểu, học hỏi và khám phá toàn diện bản sắc văn hóa vùng cao A Lưới, Thành phố Huế — từ kiến trúc nhà dài, cồng chiêng, dệt Zèng đến du lịch sinh thái và các di tích lịch sử hào hùng.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                        <div class="p-4 rounded-2xl bg-[#241A18]/90 backdrop-blur-md border-2 border-heritage-ruby shadow-lg">
+                            <div class="font-serif text-xl sm:text-2xl font-extrabold text-heritage-sun">04 Dân Tộc</div>
+                            <div class="text-xs text-heritage-ivory/90 font-medium mt-0.5">Tà Ôi, Pa Cô, Cơ Tu, Pa Hy</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-[#241A18]/90 backdrop-blur-md border-2 border-heritage-gold shadow-lg">
+                            <div class="font-serif text-xl sm:text-2xl font-extrabold text-heritage-sun">Di Sản Quốc Gia</div>
+                            <div class="text-xs text-heritage-ivory/90 font-medium mt-0.5">Dệt Zèng & Cồng chiêng</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-[#241A18]/90 backdrop-blur-md border-2 border-heritage-emerald shadow-lg">
+                            <div class="font-serif text-xl sm:text-2xl font-extrabold text-heritage-sun">A Lưới • Huế</div>
+                            <div class="text-xs text-heritage-ivory/90 font-medium mt-0.5">Bảo tồn & Phát triển</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột Phải: Ghép Nghệ Thuật 2 Ảnh Bìa Facebook -->
+                <div class="lg:col-span-5">
+                    <div class="relative p-4 sm:p-5 rounded-3xl bg-gradient-to-br from-[#2B1214]/95 via-[#4A0D12]/90 to-[#1A1110]/95 backdrop-blur-xl border-2 border-heritage-gold shadow-[0_25px_60px_rgba(0,0,0,0.75)]">
+                        <div class="flex items-center justify-between mb-3.5">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-heritage-sun">
+                                <i class="fa-solid fa-images"></i> Trang Bìa Đề Tài
+                            </span>
+                            <div class="flex items-center gap-1.5">
+                                <button onclick="switchHeroCover(1)" title="Nền trang bìa 1" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-heritage-gold text-heritage-sun hover:text-heritage-obsidian text-[11px] font-bold border border-heritage-gold/40 transition-all">Nền 1</button>
+                                <button onclick="switchHeroCover(2)" title="Nền trang bìa 2" class="px-2.5 py-1 rounded-lg bg-heritage-gold text-heritage-obsidian text-[11px] font-bold border border-heritage-sun transition-all">Nền 2</button>
+                            </div>
+                        </div>
+
+                        <!-- Khung ghép 2 ảnh Facebook -->
+                        <div class="grid grid-cols-12 gap-3 items-stretch">
+                            <!-- Ảnh 1 (Dáng đứng) -->
+                            <div class="col-span-5 group neon-brocade-frame rounded-2xl overflow-hidden cursor-pointer bg-heritage-obsidian relative"
+                                 onclick="openLightbox('https://scontent.fdad3-5.fna.fbcdn.net/v/t39.30808-6/574094334_1652353739058041_1841595072766011198_n.jpg', 'Trang Bìa 01 — Miền Di Sản Văn Hóa & Gìn Giữ Truyền Thống A Lưới', 'Hình ảnh trang bìa 01 đề tài bảo tồn bản sắc văn hóa A Lưới, Thành phố Huế.')">
+                                <img src="https://scontent.fdad3-5.fna.fbcdn.net/v/t39.30808-6/574094334_1652353739058041_1841595072766011198_n.jpg"
+                                     onerror="this.src='https://placehold.co/600x800/7A1318/FFD56B?text=Trang+Bia+01+A+Luoi'"
+                                     alt="Trang bìa 01 A Lưới"
+                                     class="w-full h-64 sm:h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+                                <span class="absolute top-2 right-2 w-7 h-7 rounded-full bg-black/70 text-heritage-sun flex items-center justify-center text-xs border border-heritage-gold/50"><i class="fa-solid fa-expand"></i></span>
+                                <div class="absolute bottom-2.5 left-2.5 right-2.5">
+                                    <span class="block text-[10px] font-bold text-heritage-sun uppercase">Bìa số 01</span>
+                                    <span class="block text-xs font-serif font-bold text-white leading-tight">Sắc Màu Di Sản</span>
+                                </div>
+                            </div>
+
+                            <!-- Ảnh 2 (Dáng ngang) -->
+                            <div class="col-span-7 group neon-brocade-frame rounded-2xl overflow-hidden cursor-pointer bg-heritage-obsidian relative"
+                                 onclick="openLightbox('https://scontent.fdad3-9.fna.fbcdn.net/v/t39.30808-6/488647749_1164320259057703_525711435401918814_n.jpg', 'Trang Bìa 02 — Miền Di Sản Văn Hóa & Gìn Giữ Truyền Thống A Lưới', 'Hình ảnh trang bìa 02 đề tài bảo tồn bản sắc văn hóa A Lưới, Thành phố Huế.')">
+                                <img src="https://scontent.fdad3-9.fna.fbcdn.net/v/t39.30808-6/488647749_1164320259057703_525711435401918814_n.jpg"
+                                     onerror="this.src='https://placehold.co/800x600/0F4C3A/FFD56B?text=Trang+Bia+02+A+Luoi'"
+                                     alt="Trang bìa 02 A Lưới"
+                                     class="w-full h-64 sm:h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+                                <span class="absolute top-2 right-2 w-7 h-7 rounded-full bg-black/70 text-heritage-sun flex items-center justify-center text-xs border border-heritage-gold/50"><i class="fa-solid fa-expand"></i></span>
+                                <div class="absolute bottom-2.5 left-3 right-3">
+                                    <span class="block text-[10px] font-bold text-heritage-sun uppercase">Bìa số 02</span>
+                                    <span class="block text-xs sm:text-sm font-serif font-bold text-white leading-tight">Gìn Giữ Truyền Thống</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="mt-3 text-[11px] text-center text-heritage-ivory/80">
+                            <i class="fa-solid fa-hand-pointer text-heritage-sun mr-1"></i> Bấm vào ảnh để phóng to toàn màn hình hoặc chọn nút Nền 1 / Nền 2 phía trên.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Thẻ Điều Hướng Nhanh -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+                <a href="#phan-1-nha-dai" class="group p-4 rounded-2xl bg-gradient-to-br from-[#2C1608] to-[#78350F] hover:from-amber-500 hover:to-yellow-400 backdrop-blur-md border-2 border-amber-400/70 transition-all shadow-2xl">
+                    <span class="font-serif text-2xl font-black text-amber-300 group-hover:text-heritage-obsidian block mb-2">01</span>
+                    <h2 class="font-serif font-bold text-base text-white group-hover:text-heritage-obsidian mb-1">Nhà Dài</h2>
+                    <p class="text-[11px] text-amber-100/90 group-hover:text-heritage-obsidian/90 leading-relaxed">Kiến trúc, nội dung & ý nghĩa.</p>
+                </a>
+                <a href="#phan-2-cong-chieng" class="group p-4 rounded-2xl bg-gradient-to-br from-[#3B0712] to-[#9F1239] hover:from-rose-500 hover:to-amber-400 backdrop-blur-md border-2 border-rose-400/70 transition-all shadow-2xl">
+                    <span class="font-serif text-2xl font-black text-rose-300 group-hover:text-heritage-obsidian block mb-2">02</span>
+                    <h2 class="font-serif font-bold text-base text-white group-hover:text-heritage-obsidian mb-1">Cồng Chiêng</h2>
+                    <p class="text-[11px] text-rose-100/90 group-hover:text-heritage-obsidian/90 leading-relaxed">Âm vang đại ngàn & lễ hội.</p>
+                </a>
+                <a href="#phan-3-zeng" class="group p-4 rounded-2xl bg-gradient-to-br from-[#2E1065] to-[#6B21A8] hover:from-purple-500 hover:to-fuchsia-400 backdrop-blur-md border-2 border-purple-400/70 transition-all shadow-2xl">
+                    <span class="font-serif text-2xl font-black text-purple-300 group-hover:text-white block mb-2">03</span>
+                    <h2 class="font-serif font-bold text-base text-white mb-1">Zèng Truyền Thống</h2>
+                    <p class="text-[11px] text-purple-100/90 leading-relaxed">Di sản Quốc gia & hạt cườm.</p>
+                </a>
+                <a href="#phan-4-du-lich-lich-su" class="group p-4 rounded-2xl bg-gradient-to-br from-[#064E3B] to-[#047857] hover:from-emerald-500 hover:to-teal-400 backdrop-blur-md border-2 border-emerald-400/70 transition-all shadow-2xl">
+                    <span class="font-serif text-2xl font-black text-emerald-300 group-hover:text-heritage-obsidian block mb-2">04</span>
+                    <h2 class="font-serif font-bold text-base text-white group-hover:text-heritage-obsidian mb-1">Du Lịch & Lịch Sử</h2>
+                    <p class="text-[11px] text-emerald-100/90 group-hover:text-heritage-obsidian/90 leading-relaxed">Thác A Nôr & Sân bay A So.</p>
+                </a>
+                <a href="#phan-5-trai-nghiem" class="group p-4 rounded-2xl bg-gradient-to-br from-[#0B2948] to-[#0284C7] hover:from-cyan-400 hover:to-sky-300 backdrop-blur-md border-2 border-cyan-300/70 transition-all shadow-2xl sm:col-span-2 lg:col-span-1">
+                    <span class="font-serif text-2xl font-black text-cyan-200 group-hover:text-heritage-obsidian block mb-2">05</span>
+                    <h2 class="font-serif font-bold text-base text-white group-hover:text-heritage-obsidian mb-1">Trải Nghiệm</h2>
+                    <p class="text-[11px] text-cyan-100/90 group-hover:text-heritage-obsidian/90 leading-relaxed">Đố vui & đăng ký tour A Lưới.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="zeng-border-strip"></div>
+
+    <!-- ==================== PHẦN 1: NHÀ DÀI TRUYỀN THỐNG ==================== -->
+    <section id="phan-1-nha-dai" class="py-20 sm:py-24 bg-gradient-to-br from-[#FFF8EB] via-[#FEF0D5] to-[#FDE2B8] dark:from-[#241509] dark:via-[#2E1A0B] dark:to-[#1C1108] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between border-b-2 border-amber-600/40 pb-6 mb-12 gap-4">
+                <div class="flex items-start gap-4 sm:gap-6">
+                    <span class="font-serif text-5xl sm:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-b from-amber-600 to-yellow-500 leading-none select-none">01</span>
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gradient-to-r from-amber-700 to-amber-600 text-amber-100 text-xs font-bold uppercase tracking-widest mb-2 shadow">
+                            Phần 01 • Kiến Trúc Bản Địa Vùng Cao
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-amber-950 dark:text-amber-200">
+                            Nhà Dài Truyền Thống A Lưới
+                        </h2>
+                    </div>
+                </div>
+                <p class="text-sm font-medium text-amber-900/85 dark:text-amber-100/80 max-w-md">
+                    Biểu tượng kiến trúc đoàn kết và không gian sinh hoạt cộng đồng của đồng bào Tà Ôi, Pa Cô, Cơ Tu.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-12">
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="p-6 rounded-3xl bg-white/95 dark:bg-[#2B190C] shadow-lg border-l-4 border-amber-600">
+                        <h3 class="font-serif text-xl font-bold text-amber-900 dark:text-amber-300 mb-2">
+                            Nội dung kiến trúc: Mái mai rùa & Vật liệu tự nhiên
+                        </h3>
+                        <p class="text-sm sm:text-base text-heritage-obsidian/90 dark:text-amber-50/90 leading-relaxed">
+                            Nhà dài truyền thống tại A Lưới (như Nhà Gươl của người Cơ Tu, Nhà Moong của người Pa Cô) được dựng hoàn toàn từ gỗ lim, tre nứa và lợp lá mây với <strong>bộ mái uốn cong hình mai rùa</strong> vững chãi. Các cấu kiện được liên kết bằng mộng gỗ và dây song mây, không dùng đinh sắt nhưng chịu lực và chống chọi bão gió rất tuyệt vời.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-3xl bg-white/95 dark:bg-[#2B190C] shadow-lg border-l-4 border-orange-600">
+                        <h3 class="font-serif text-xl font-bold text-amber-900 dark:text-amber-300 mb-2">
+                            Ý nghĩa văn hóa & Không gian sinh hoạt cộng đồng
+                        </h3>
+                        <p class="text-sm sm:text-base text-heritage-obsidian/90 dark:text-amber-50/90 leading-relaxed">
+                            Mỗi ngôi nhà dài là "mái nhà chung" của đại gia đình hoặc cả bản làng. Càng có nhiều thế hệ hoặc thành viên mới lập gia thất, ngôi nhà lại được nối dài thêm một nhịp. Trung tâm nhà luôn có cột vật tổ và <strong>bếp lửa thiêng</strong> sưởi ấm, là nơi già làng truyền dạy sử thi, luật tục và tổ chức các sinh hoạt tâm linh quan trọng.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 space-y-5">
+                    <!-- Ảnh Nhà dài từ đường link khamphahue.com.vn yêu cầu -->
+                    <div class="group neon-brocade-frame rounded-3xl overflow-hidden cursor-pointer bg-heritage-obsidian"
+                         onclick="openLightbox('https://khamphahue.com.vn/Portals/0/Hue24h/VanHoa-DuLich/2021/BichTTN/ALuoiHue/Khamphahue_Nha-sinh-hoat-cong-dong_ALuoiHue_Nha-Guol.jpg', 'Nhà Dài & Nhà Sinh Hoạt Cộng Đồng A Lưới — Thành Phố Huế', 'Hình ảnh thực tế kiến trúc nhà sinh hoạt cộng đồng và nhà dài truyền thống của đồng bào vùng cao A Lưới.')">
+                        <div class="relative overflow-hidden">
+                            <img src="https://khamphahue.com.vn/Portals/0/Hue24h/VanHoa-DuLich/2021/BichTTN/ALuoiHue/Khamphahue_Nha-sinh-hoat-cong-dong_ALuoiHue_Nha-Guol.jpg"
+                                 onerror="this.src='https://placehold.co/900x600/78350F/FFD56B?text=Nha+Dai+A+Luoi'"
+                                 alt="Nhà dài truyền thống A Lưới"
+                                 class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                            <span class="absolute top-3.5 right-3.5 px-3 py-1.5 rounded-full bg-heritage-obsidian/85 text-amber-300 text-xs font-bold border border-amber-400/60 shadow">
+                                <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Phóng to ảnh
+                            </span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">Tư liệu chuẩn</span>
+                                <h4 class="font-serif font-bold text-white text-lg">Nhà Dài & Nhà Sinh Hoạt Cộng Đồng A Lưới</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kho ảnh bổ sung Phần 1 -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-[#2B190C] border-2 border-amber-500/60 shadow-2xl">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-amber-500/30">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-amber-700 dark:text-amber-300">
+                            <i class="fa-solid fa-camera-retro mr-1.5"></i> Kho Ảnh Tự Do • Phần 01
+                        </span>
+                        <h3 class="font-serif text-2xl font-extrabold text-amber-950 dark:text-white mt-1">
+                            Bộ Sưu Tập Ảnh Nhà Dài Do Bạn Bổ Sung
+                        </h3>
+                    </div>
+                    <button onclick="openUploadModal('nhadai')" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 text-white font-bold text-xs sm:text-sm border border-amber-300 shadow-lg transition-all flex items-center justify-center gap-2 shrink-0">
+                        <i class="fa-solid fa-plus-circle text-base"></i> Thêm Ảnh Vào Mục Này
+                    </button>
+                </div>
+                <div id="gallery-nhadai" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="zeng-border-strip"></div>
+
+    <!-- ==================== PHẦN 2: CỒNG CHIÊNG ==================== -->
+    <section id="phan-2-cong-chieng" class="py-20 sm:py-24 bg-gradient-to-br from-[#2B070E] via-[#4C0D19] to-[#1E060B] text-rose-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between border-b-2 border-rose-400/40 pb-6 mb-12 gap-4">
+                <div class="flex items-start gap-4 sm:gap-6">
+                    <span class="font-serif text-5xl sm:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-b from-rose-400 to-amber-300 leading-none select-none">02</span>
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 text-white text-xs font-bold uppercase tracking-widest mb-2 shadow">
+                            Phần 02 • Thanh Âm Linh Thiêng Đại Ngàn
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-white">
+                            Văn Hóa Cồng Chiêng A Lưới
+                        </h2>
+                    </div>
+                </div>
+                <p class="text-sm font-medium text-rose-100/85 max-w-md">
+                    Tiếng nói tâm linh kết nối con người với thần linh và cội nguồn trong các mùa lễ hội.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-12">
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="p-6 rounded-3xl bg-[#380A14]/90 border-l-4 border-rose-500 shadow-xl">
+                        <h3 class="font-serif text-xl font-bold text-amber-300 mb-2">
+                            Nội dung nghệ thuật: Dàn chiêng ngũ cung & Nhạc cụ bản địa
+                        </h3>
+                        <p class="text-sm sm:text-base text-rose-50/90 leading-relaxed">
+                            Cồng chiêng A Lưới bao gồm chiêng núm trầm hùng và chiêng bằng thanh thoát, hòa quyện cùng khèn bè và đàn Ta Lư. Âm thanh cồng chiêng vang vọng trong không gian núi rừng tạo nên sức hút kỳ lạ, là biểu tượng của tinh thần đoàn kết và sức sống mãnh liệt của đồng bào Pa Cô, Tà Ôi.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-3xl bg-[#380A14]/90 border-l-4 border-amber-400 shadow-xl">
+                        <h3 class="font-serif text-xl font-bold text-amber-300 mb-2">
+                            Ý nghĩa trong Lễ hội A Da Koonh & Múa Za Zá
+                        </h3>
+                        <p class="text-sm sm:text-base text-rose-50/90 leading-relaxed">
+                            Trong Lễ mừng lúa mới (A Da Koonh) hay các nghi lễ lớn, tiếng chiêng dẫn nhịp cho điệu múa Za Zá uyển chuyển. Cồng chiêng không chỉ là nhạc cụ mà còn là báu vật thiêng liêng gửi gắm lời cầu mong mưa thuận gió hòa, mùa màng bội thu và bản làng bình yên tới Giàng.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 space-y-5">
+                    <!-- Ảnh Cồng chiêng từ đường link khamphahue.com.vn yêu cầu -->
+                    <div class="group neon-brocade-frame rounded-3xl overflow-hidden cursor-pointer bg-heritage-obsidian"
+                         onclick="openLightbox('https://khamphahue.com.vn/Portals/0/Medias/Nam2026/T3/image%20(3).jpg', 'Biểu Diễn Cồng Chiêng Truyền Thống A Lưới — Thành Phố Huế', 'Các nghệ nhân vùng cao A Lưới trình diễn cồng chiêng trong trang phục thổ cẩm truyền thống.')">
+                        <div class="relative overflow-hidden">
+                            <img src="https://khamphahue.com.vn/Portals/0/Medias/Nam2026/T3/image%20(3).jpg"
+                                 onerror="this.src='https://placehold.co/900x600/881337/FFD56B?text=Cong+Chieng+A+Luoi'"
+                                 alt="Văn hóa cồng chiêng A Lưới"
+                                 class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                            <span class="absolute top-3.5 right-3.5 px-3 py-1.5 rounded-full bg-heritage-obsidian/85 text-rose-300 text-xs font-bold border border-rose-400/60 shadow">
+                                <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Phóng to ảnh
+                            </span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">Tư liệu chuẩn</span>
+                                <h4 class="font-serif font-bold text-white text-lg">Nghệ Nhân Biểu Diễn Cồng Chiêng A Lưới</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kho ảnh bổ sung Phần 2 -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-[#380A14]/95 border-2 border-rose-400/60 shadow-2xl">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-rose-400/30">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-amber-300">
+                            <i class="fa-solid fa-camera-retro mr-1.5"></i> Kho Ảnh Tự Do • Phần 02
+                        </span>
+                        <h3 class="font-serif text-2xl font-extrabold text-white mt-1">
+                            Bộ Sưu Tập Ảnh Cồng Chiêng Do Bạn Bổ Sung
+                        </h3>
+                    </div>
+                    <button onclick="openUploadModal('chieng')" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-300 text-heritage-obsidian font-bold text-xs sm:text-sm border border-amber-200 shadow-lg transition-all flex items-center justify-center gap-2 shrink-0">
+                        <i class="fa-solid fa-plus-circle text-base"></i> Thêm Ảnh Vào Mục Này
+                    </button>
+                </div>
+                <div id="gallery-chieng" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="zeng-border-strip"></div>
+
+    <!-- ==================== PHẦN 3: ZÈNG TRUYỀN THỐNG ==================== -->
+    <section id="phan-3-zeng" class="py-20 sm:py-24 bg-gradient-to-br from-[#F8F3FF] via-[#EFE5FF] to-[#E4D2FF] dark:from-[#1B0E2E] dark:via-[#281442] dark:to-[#140A24] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between border-b-2 border-purple-600/40 pb-6 mb-12 gap-4">
+                <div class="flex items-start gap-4 sm:gap-6">
+                    <span class="font-serif text-5xl sm:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-b from-purple-700 to-fuchsia-500 leading-none select-none">03</span>
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gradient-to-r from-purple-700 to-fuchsia-600 text-white text-xs font-bold uppercase tracking-widest mb-2 shadow">
+                            Phần 03 • Di Sản Văn Hóa Phi Vật Thể Quốc Gia
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-purple-950 dark:text-purple-200">
+                            Zèng Truyền Thống A Lưới
+                        </h2>
+                    </div>
+                </div>
+                <p class="text-sm font-medium text-purple-900/85 dark:text-purple-100/80 max-w-md">
+                    Kiệt tác dệt thổ cẩm đính hạt cườm độc nhất vô nhị của đồng bào Tà Ôi.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-12">
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="p-6 rounded-3xl bg-white/95 dark:bg-[#24133B] shadow-lg border-l-4 border-purple-600">
+                        <h3 class="font-serif text-xl font-bold text-purple-900 dark:text-purple-300 mb-2">
+                            Nội dung kỹ thuật: Khung cửi thủ công & Kỹ thuật đính hạt cườm
+                        </h3>
+                        <p class="text-sm sm:text-base text-heritage-obsidian/90 dark:text-purple-50/90 leading-relaxed">
+                            Nghệ thuật dệt Zèng (Dzèng) của người Tà Ôi đã được công nhận là Di sản văn hóa phi vật thể Quốc gia. Điểm đặc sắc nhất là kỹ thuật <strong>luồn và đính trực tiếp các hạt cườm vào sợi dọc ngay trong lúc dệt</strong> trên khung cửi, tạo nên hoa văn nổi khối lấp lánh vô cùng tinh xảo.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-3xl bg-white/95 dark:bg-[#24133B] shadow-lg border-l-4 border-fuchsia-600">
+                        <h3 class="font-serif text-xl font-bold text-purple-900 dark:text-purple-300 mb-2">
+                            Ý nghĩa nhân văn & Sính lễ thiêng liêng
+                        </h3>
+                        <p class="text-sm sm:text-base text-heritage-obsidian/90 dark:text-purple-50/90 leading-relaxed">
+                            Tấm Zèng là thước đo sự khéo léo, kiên nhẫn của người phụ nữ Tà Ôi, đồng thời là lễ vật không thể thiếu trong cưới hỏi và các nghi lễ lớn. Ngày nay, Zèng A Lưới vươn xa trên các sàn diễn thời trang, tạo sinh kế bền vững và khẳng định niềm tự hào văn hóa vùng cao Thành phố Huế.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 space-y-5">
+                    <!-- Ảnh Zèng từ đường link tapchicongthuong.vn yêu cầu -->
+                    <div class="group neon-brocade-frame rounded-3xl overflow-hidden cursor-pointer bg-heritage-obsidian"
+                         onclick="openLightbox('https://imgcdn.tapchicongthuong.vn/thumb/w_1920/tcct-media/23/8/14/det-dzeng-a-luoi-di-san-phi-vat-the-quoc-gia_64d9971b90d1d.jpg', 'Nghệ Thuật Dệt Zèng A Lưới — Di Sản Phi Vật Thể Quốc Gia', 'Nghệ nhân đồng bào Tà Ôi tại A Lưới tỉ mỉ đính từng hạt cườm lên khung cửi dệt Zèng truyền thống.')">
+                        <div class="relative overflow-hidden">
+                            <img src="https://imgcdn.tapchicongthuong.vn/thumb/w_1920/tcct-media/23/8/14/det-dzeng-a-luoi-di-san-phi-vat-the-quoc-gia_64d9971b90d1d.jpg"
+                                 onerror="this.src='https://placehold.co/900x600/581C87/FFD56B?text=Det+Zeng+A+Luoi'"
+                                 alt="Dệt Zèng truyền thống A Lưới"
+                                 class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                            <span class="absolute top-3.5 right-3.5 px-3 py-1.5 rounded-full bg-heritage-obsidian/85 text-purple-300 text-xs font-bold border border-purple-400/60 shadow">
+                                <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Phóng to ảnh
+                            </span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <span class="text-xs font-bold text-purple-300 uppercase tracking-wider">Tư liệu chuẩn</span>
+                                <h4 class="font-serif font-bold text-white text-lg">Nghệ Thuật Dệt Zèng & Đính Cườm Tà Ôi</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kho ảnh bổ sung Phần 3 -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-[#24133B] border-2 border-purple-500/60 shadow-2xl">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-purple-500/30">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-purple-700 dark:text-purple-300">
+                            <i class="fa-solid fa-camera-retro mr-1.5"></i> Kho Ảnh Tự Do • Phần 03
+                        </span>
+                        <h3 class="font-serif text-2xl font-extrabold text-purple-950 dark:text-white mt-1">
+                            Bộ Sưu Tập Ảnh Zèng Do Bạn Bổ Sung
+                        </h3>
+                    </div>
+                    <button onclick="openUploadModal('zeng')" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-purple-700 to-fuchsia-600 text-white font-bold text-xs sm:text-sm border border-purple-300 shadow-lg transition-all flex items-center justify-center gap-2 shrink-0">
+                        <i class="fa-solid fa-plus-circle text-base"></i> Thêm Ảnh Vào Mục Này
+                    </button>
+                </div>
+                <div id="gallery-zeng" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="zeng-border-strip"></div>
+
+    <!-- ==================== PHẦN 4: DU LỊCH VÀ LỊCH SỬ ==================== -->
+    <section id="phan-4-du-lich-lich-su" class="py-20 sm:py-24 bg-gradient-to-br from-[#062C22] via-[#0B4636] to-[#041F18] text-emerald-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between border-b-2 border-emerald-400/40 pb-6 mb-12 gap-4">
+                <div class="flex items-start gap-4 sm:gap-6">
+                    <span class="font-serif text-5xl sm:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-b from-emerald-300 to-amber-300 leading-none select-none">04</span>
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 text-heritage-obsidian text-xs font-extrabold uppercase tracking-widest mb-2 shadow">
+                            Phần 04 • Thiên Nhiên Nguyên Sơ & Di Tích Hào Hùng
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-white">
+                            Du Lịch Và Lịch Sử A Lưới
+                        </h2>
+                    </div>
+                </div>
+                <p class="text-sm font-medium text-emerald-100/85 max-w-md">
+                    Khám phá du lịch sinh thái Thác A Nôr và các di tích lịch sử bất tử như Sân bay A So, Đồi A Bia.
+                </p>
+            </div>
+
+            <!-- 4.1 Du lịch sinh thái A Lưới (ảnh khamphahue.com.vn/.../KhamPhaHue_DuLichALuoi13.jpg) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-16 pb-14 border-b border-emerald-400/25">
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-water"></i> 4.1 • Du Lịch Sinh Thái A Lưới
+                    </div>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">
+                        Khu Du Lịch Sinh Thái Thác A Nôr & Cảnh Quan Đại Ngàn
+                    </h3>
+                    <p class="text-sm sm:text-base text-emerald-50/90 leading-relaxed">
+                        Nằm giữa thung lũng xanh mát của vùng cao A Lưới, <strong>Khu du lịch sinh thái Thác A Nôr</strong> nổi tiếng với hệ thống 3 tầng thác nước trắng xóa, bao quanh là rừng nguyên sinh bạt ngàn và khí hậu mát mẻ quanh năm ("Đà Lạt của xứ Huế"). Du khách đến đây có thể tắm thác, thưởng thức cơm lam, gà nướng và trải nghiệm không gian homestay nhà sàn truyền thống.
+                    </p>
+                </div>
+                <div class="lg:col-span-5">
+                    <div class="group neon-brocade-frame rounded-3xl overflow-hidden cursor-pointer bg-heritage-obsidian"
+                         onclick="openLightbox('https://khamphahue.com.vn/Portals/0/KhamPhaHue_ThiHTH/DuLichALuoi/KhamPhaHue_DuLichALuoi13.jpg', 'Khu Du Lịch Sinh Thái Thác A Nôr — A Lưới', 'Cảnh sắc thiên nhiên hùng vĩ tại Khu du lịch sinh thái Thác A Nôr, A Lưới, Thành phố Huế.')">
+                        <div class="relative overflow-hidden">
+                            <img src="https://khamphahue.com.vn/Portals/0/KhamPhaHue_ThiHTH/DuLichALuoi/KhamPhaHue_DuLichALuoi13.jpg"
+                                 onerror="this.src='https://placehold.co/900x600/064E3B/FFD56B?text=Thac+A+Nor'"
+                                 alt="Du lịch sinh thái A Lưới"
+                                 class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                            <span class="absolute top-3.5 right-3.5 px-3 py-1.5 rounded-full bg-heritage-obsidian/85 text-emerald-300 text-xs font-bold border border-emerald-400/60 shadow"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Phóng to</span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <span class="text-xs font-bold text-emerald-300 uppercase tracking-wider">Du lịch sinh thái</span>
+                                <h4 class="font-serif font-bold text-white text-lg">Thác A Nôr — A Lưới, Thành Phố Huế</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4.2 Di tích lịch sử (ảnh huesmiletravel.com.vn/.../San-bay-A-So.jpg kèm giới thiệu Đồi A Bia) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-12">
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <div class="group neon-brocade-frame rounded-3xl overflow-hidden cursor-pointer bg-heritage-obsidian"
+                         onclick="openLightbox('https://huesmiletravel.com.vn/wp-content/uploads/2025/09/San-bay-A-So.jpg', 'Di Tích Lịch Sử Sân Bay A So — A Lưới', 'Khu di tích lịch sử Sân bay A So tại A Lưới — chứng tích chiến tranh và khát vọng hòa bình.')">
+                        <div class="relative overflow-hidden">
+                            <img src="https://huesmiletravel.com.vn/wp-content/uploads/2025/09/San-bay-A-So.jpg"
+                                 onerror="this.src='https://placehold.co/900x600/0F4C3A/FFD56B?text=San+Bay+A+So'"
+                                 alt="Sân bay A So"
+                                 class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                            <span class="absolute top-3.5 right-3.5 px-3 py-1.5 rounded-full bg-heritage-obsidian/85 text-amber-300 text-xs font-bold border border-amber-400/60 shadow"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Phóng to</span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">Di tích lịch sử</span>
+                                <h4 class="font-serif font-bold text-white text-lg">Sân Bay A So — A Lưới, Thành Phố Huế</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-4 order-1 lg:order-2">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-400/20 border border-amber-400/50 text-amber-300 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-monument"></i> 4.2 • Di Tích Lịch Sử Hào Hùng
+                    </div>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">
+                        Sân Bay A So & Di Tích Đồi A Bia (Hamburger Hill)
+                    </h3>
+                    <p class="text-sm sm:text-base text-emerald-50/90 leading-relaxed">
+                        <strong>Di tích Sân bay A So:</strong> Căn cứ quân sự chiến lược quan trọng trên hành lang biên giới Việt – Lào trong kháng chiến chống Mỹ. Chiến thắng giải phóng A So năm 1966 đã mở cánh cửa chiến lược cho tuyến đường Trường Sơn huyền thoại chi viện miền Nam.
+                    </p>
+                    <p class="text-sm sm:text-base text-emerald-50/90 leading-relaxed">
+                        <strong>Di tích Đồi A Bia (cao 937m):</strong> Nổi tiếng với trận chiến lịch sử năm 1969, nay là điểm đến về nguồn thiêng liêng giáo dục truyền thống yêu nước và ý chí quật cường của quân và dân ta.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kho ảnh bổ sung Phần 4 -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-[#041F18]/95 border-2 border-emerald-400/60 shadow-2xl">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-emerald-400/30">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-emerald-300">
+                            <i class="fa-solid fa-camera-retro mr-1.5"></i> Kho Ảnh Tự Do • Phần 04
+                        </span>
+                        <h3 class="font-serif text-2xl font-extrabold text-white mt-1">
+                            Bộ Sưu Tập Ảnh Du Lịch & Lịch Sử Do Bạn Bổ Sung
+                        </h3>
+                    </div>
+                    <button onclick="openUploadModal('dulich')" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-300 text-heritage-obsidian font-bold text-xs sm:text-sm border border-emerald-200 shadow-lg transition-all flex items-center justify-center gap-2 shrink-0">
+                        <i class="fa-solid fa-plus-circle text-base"></i> Thêm Ảnh Vào Mục Này
+                    </button>
+                </div>
+                <div id="gallery-dulich" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="zeng-border-strip"></div>
+
+    <!-- ==================== PHẦN 5: TRẢI NGHIỆM & KHÁM PHÁ ==================== -->
+    <section id="phan-5-trai-nghiem" class="py-20 sm:py-24 bg-gradient-to-br from-[#0B1E36] via-[#132E52] to-[#081526] text-sky-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-cyan-400/20 text-cyan-300 text-xs font-bold uppercase tracking-widest mb-3 border border-cyan-400/50">
+                    Phần 05 • Trải Nghiệm & Khám Phá Sâu
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4">
+                    Tìm Hiểu Sâu & Đăng Ký Du Lịch A Lưới
+                </h2>
+                <p class="text-sm sm:text-base text-sky-100/85 leading-relaxed">
+                    Kiểm tra kiến thức qua trò chơi đố vui hoặc đăng ký ngay chuyến hành trình thực tế về thăm A Lưới, Thành phố Huế.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Đố vui kiến thức -->
+                <div class="lg:col-span-6 p-6 sm:p-8 rounded-3xl bg-[#11294A] border-2 border-cyan-400/50 shadow-2xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-cyan-300 flex items-center gap-2">
+                            <i class="fa-solid fa-brain"></i> Thử Tài Hiểu Biết Về A Lưới
+                        </h3>
+                        <span id="quizScoreBadge" class="px-3 py-1 rounded-full bg-cyan-400 text-heritage-obsidian text-xs font-extrabold">Điểm: 0 / 3</span>
+                    </div>
+                    <div id="quizContainer" class="space-y-4">
+                        <div class="p-4 rounded-2xl bg-white/5 border border-cyan-400/25">
+                            <p class="text-xs sm:text-sm font-bold text-white mb-2.5">1. Điểm đặc sắc nhất của nghệ thuật dệt Zèng người Tà Ôi ở A Lưới là gì?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                <button onclick="answerQuiz(1, true, this)" class="quiz-opt-1 text-left px-3 py-2 rounded-xl bg-white/10 hover:bg-cyan-500/30 text-xs border border-white/15">A. Đính hạt cườm trực tiếp khi dệt</button>
+                                <button onclick="answerQuiz(1, false, this)" class="quiz-opt-1 text-left px-3 py-2 rounded-xl bg-white/10 hover:bg-cyan-500/30 text-xs border border-white/15">B. In hoa văn bằng máy</button>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/5 border border-cyan-400/25">
+                            <p class="text-xs sm:text-sm font-bold text-white mb-2.5">2. Bộ mái của Nhà dài truyền thống A Lưới mô phỏng hình dáng gì?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                <button onclick="answerQuiz(2, false, this)" class="quiz-opt-2 text-left px-3 py-2 rounded-xl bg-white/10 hover:bg-cyan-500/30 text-xs border border-white/15">A. Mái bằng hiện đại</button>
+                                <button onclick="answerQuiz(2, true, this)" class="quiz-opt-2 text-left px-3 py-2 rounded-xl bg-white/10 hover:bg-cyan-500/30 text-xs border border-white/15">B. Mái uốn cong hình mai rùa</button>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/5 border border-cyan-400/25">
+                            <p class="text-xs sm:text-sm font-bold text-white mb-2.5">3. Khu du lịch sinh thái nổi tiếng với 3 tầng thác tại A Lưới tên là gì?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                <button onclick="answerQuiz(3, true, this)" class="quiz-opt-3 text-left px-3 py-2 rounded-xl bg-white/10 hover:bg-cyan-500/30 text-xs border border-white/15">A. Thác sinh thái A Nôr</button>
+                                <button onclick="answerQuiz(3, false, this)" class="quiz-opt-3 text-left px-3 py-2 rounded-xl bg-white/10 hover:bg-cyan-500/30 text-xs border border-white/15">B. Thác Bản Giốc</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="quizFeedback" class="mt-4 p-3 rounded-xl bg-cyan-950/80 border border-cyan-400/40 text-xs text-cyan-200 text-center font-medium">💡 Hãy chọn đáp án để nhận kết quả ngay!</div>
+                </div>
+
+                <!-- Đăng ký tour -->
+                <div class="lg:col-span-6 p-6 sm:p-8 rounded-3xl bg-[#11294A] border-2 border-amber-400/60 shadow-2xl">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-amber-300 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-route"></i> Đăng Ký Trải Nghiệm & Du Lịch A Lưới
+                    </h3>
+                    <p class="text-xs sm:text-sm text-sky-100/85 mb-5">Đăng ký tham quan nhà dài, học dệt Zèng hoặc khám phá thiên nhiên A Lưới:</p>
+                    <form onsubmit="handleExperienceForm(event)" class="space-y-3.5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <div>
+                                <label class="block text-xs font-semibold text-cyan-200 mb-1">Họ tên:</label>
+                                <input type="text" id="expName" required placeholder="Nhập họ tên..." class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-cyan-400/40 text-sm text-white placeholder-sky-200/50">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-cyan-200 mb-1">Điện thoại / Email:</label>
+                                <input type="text" id="expContact" required placeholder="SĐT hoặc Email..." class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-cyan-400/40 text-sm text-white placeholder-sky-200/50">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-cyan-200 mb-1">Hoạt động muốn tham gia:</label>
+                            <select id="expActivity" class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1E36] border border-cyan-400/40 text-sm text-white">
+                                <option value="Học dệt Zèng đính cườm cùng nghệ nhân Tà Ôi">Học dệt Zèng đính cườm cùng nghệ nhân Tà Ôi</option>
+                                <option value="Giao lưu cồng chiêng & múa Za Zá">Giao lưu cồng chiêng & múa Za Zá</option>
+                                <option value="Nghỉ đêm nhà dài & ẩm thực núi rừng">Nghỉ đêm nhà dài & ẩm thực núi rừng</option>
+                                <option value="Khám phá Thác A Nôr & Di tích Sân bay A So">Khám phá Thác A Nôr & Di tích Sân bay A So</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-300 text-heritage-obsidian font-extrabold text-sm shadow-xl flex items-center justify-center gap-2 mt-2">
+                            <i class="fa-solid fa-paper-plane"></i> Gửi Đăng Ký Trải Nghiệm
+                        </button>
+                    </form>
+                    <div id="expSuccessBox" class="hidden mt-4 p-4 rounded-2xl bg-emerald-900/85 border border-emerald-400 text-xs text-emerald-100"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== KHU VỰC TẢI XUẤT FILE WEB ==================== -->
+    <section id="export-section" class="py-16 bg-gradient-to-r from-[#2D080B] via-[#4D1016] to-[#0F4C3A] text-heritage-ivory border-t border-heritage-gold/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-serif text-2xl sm:text-4xl font-extrabold text-white mb-4">
+                Tải Về File Web Hoàn Chỉnh Kèm Ảnh (.HTML)
+            </h2>
+            <p class="text-sm sm:text-base text-heritage-ivory/90 leading-relaxed mb-7">
+                Sau khi thêm ảnh cá nhân vào từng mục, bấm nút bên dưới để lưu toàn bộ trang web thành một file độc lập:
+            </p>
+            <button onclick="exportFullHtmlWithImages()" class="px-7 py-4 rounded-2xl bg-gradient-to-r from-heritage-gold to-heritage-sun text-heritage-obsidian font-extrabold text-sm sm:text-base shadow-2xl border-2 border-white transition-all flex items-center gap-3 mx-auto">
+                <i class="fa-solid fa-download text-lg text-heritage-ruby"></i>
+                <span>Tải Về File Web Hoàn Chỉnh Kèm Ảnh (.HTML)</span>
+            </button>
+            <p id="exportStatus" class="mt-4 text-xs text-heritage-sun font-medium"></p>
+        </div>
+    </section>
+
+    <!-- MODAL UPLOAD ẢNH -->
+    <div id="uploadModal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4" onclick="if(event.target === this) closeUploadModal()">
+        <div class="max-w-lg w-full bg-heritage-charcoal text-heritage-ivory rounded-3xl border-2 border-heritage-gold shadow-2xl overflow-hidden p-6 space-y-4">
+            <div class="flex items-center justify-between border-b border-heritage-gold/30 pb-3">
+                <h3 class="font-serif font-bold text-lg text-heritage-sun" id="uploadModalTitle">Thêm Ảnh Vào Mục</h3>
+                <button onclick="closeUploadModal()" class="text-white hover:text-heritage-sun"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+            <form onsubmit="handleImageUpload(event)" class="space-y-4">
+                <input type="hidden" id="uploadCategory" value="nhadai">
+                <div>
+                    <label class="block text-xs font-bold text-heritage-sun uppercase mb-1">1. Chọn file ảnh:</label>
+                    <input type="file" id="uploadFiles" accept="image/*" multiple required class="w-full text-xs text-heritage-ivory file:py-2 file:px-4 file:rounded-xl file:border-0 file:bg-heritage-gold file:text-heritage-obsidian cursor-pointer bg-black/30 rounded-xl border border-heritage-gold/40 p-2">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-heritage-sun uppercase mb-1">2. Tiêu đề / Tên ảnh:</label>
+                    <input type="text" id="uploadTitle" required placeholder="Nhập tên ảnh..." class="w-full px-3 py-2 rounded-xl bg-black/40 border border-heritage-gold/40 text-sm text-white">
+                </div>
+                <div class="pt-2 flex justify-end gap-3">
+                    <button type="button" onclick="closeUploadModal()" class="px-4 py-2 rounded-xl bg-white/10 text-xs font-bold text-white">Hủy</button>
+                    <button type="submit" class="px-6 py-2 rounded-xl bg-heritage-gold text-heritage-obsidian font-extrabold text-xs">Lưu Ảnh</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-md flex items-center justify-center p-4" onclick="if(event.target === this) closeLightbox()">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 w-12 h-12 rounded-full bg-heritage-ruby text-white flex items-center justify-center text-xl shadow-2xl z-50"><i class="fa-solid fa-xmark"></i></button>
+        <div class="max-w-5xl w-full bg-heritage-obsidian rounded-3xl overflow-hidden border-2 border-heritage-gold/70 shadow-2xl flex flex-col md:flex-row">
+            <div class="md:w-2/3 bg-black flex items-center justify-center p-4">
+                <img id="lightboxImg" src="" alt="Phóng to" class="max-h-[75vh] w-auto object-contain rounded-xl">
+            </div>
+            <div class="md:w-1/3 p-6 flex flex-col justify-between bg-heritage-charcoal text-heritage-ivory">
+                <div>
+                    <h3 id="lightboxTitle" class="font-serif text-xl font-bold text-white mb-2"></h3>
+                    <p id="lightboxDesc" class="text-xs text-heritage-ivory/90 leading-relaxed"></p>
+                </div>
+                <button onclick="closeLightbox()" class="mt-6 px-4 py-2 rounded-xl bg-heritage-ruby text-white font-bold text-xs">Đóng</button>
+            </div>
+        </div>
+    </div>
+
+    <script id="embedded-gallery-data" type="application/json">{"nhadai":[],"chieng":[],"zeng":[],"dulich":[]}</script>
+
+    <script>
+        // Đom đóm bay
+        const sparkContainer = document.getElementById('heroSparksContainer');
+        if (sparkContainer) {
+            for (let i = 0; i < 25; i++) {
+                const span = document.createElement('span');
+                span.className = 'neon-spark';
+                span.style.width = `${Math.random() * 5 + 3}px`;
+                span.style.height = span.style.width;
+                span.style.left = `${Math.random() * 100}%`;
+                span.style.top = `${Math.random() * 80 + 20}%`;
+                span.style.animationDuration = `${Math.random() * 4 + 3}s`;
+                sparkContainer.appendChild(span);
+            }
+        }
+
+        // Chuyển đổi 2 ảnh bìa
+        const heroCoverUrls = {
+            1: 'https://scontent.fdad3-5.fna.fbcdn.net/v/t39.30808-6/574094334_1652353739058041_1841595072766011198_n.jpg',
+            2: 'https://scontent.fdad3-9.fna.fbcdn.net/v/t39.30808-6/488647749_1164320259057703_525711435401918814_n.jpg'
+        };
+        function switchHeroCover(num) {
+            const bgImg = document.getElementById('heroBackdropImg');
+            if (bgImg && heroCoverUrls[num]) bgImg.src = heroCoverUrls[num];
+        }
+
+        // Quản lý ảnh kho tự do
+        let userGalleries = { nhadai: [], chieng: [], zeng: [], dulich: [] };
+        function initGalleries() {
+            try {
+                const data = JSON.parse(document.getElementById('embedded-gallery-data').textContent);
+                ['nhadai', 'chieng', 'zeng', 'dulich'].forEach(cat => { if (data[cat]) userGalleries[cat] = data[cat]; });
+            } catch (e) {}
+            renderAllGalleries();
+        }
+        function renderAllGalleries() {
+            ['nhadai', 'chieng', 'zeng', 'dulich'].forEach(cat => {
+                const container = document.getElementById(`gallery-${cat}`);
+                if (!container) return;
+                container.innerHTML = '';
+                const items = userGalleries[cat] || [];
+                if (items.length === 0) {
+                    container.innerHTML = `<div onclick="openUploadModal('${cat}')" class="col-span-full py-6 text-center text-xs opacity-80 cursor-pointer border-2 border-dashed border-heritage-gold/40 rounded-xl bg-black/20 hover:bg-black/40 transition-all">Chưa có ảnh bổ sung. Bấm vào đây để thêm ảnh cá nhân của bạn!</div>`;
+                    return;
+                }
+                items.forEach((item, idx) => {
+                    const card = document.createElement('div');
+                    card.className = 'group neon-brocade-frame rounded-2xl overflow-hidden bg-heritage-obsidian relative flex flex-col';
+                    card.innerHTML = `
+                        <div class="relative h-44 overflow-hidden cursor-pointer" onclick="openLightbox('${item.src}', '${item.title}', '${item.desc || ''}')">
+                            <img src="${item.src}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-2.5 bg-heritage-charcoal flex items-center justify-between text-xs text-white">
+                            <span class="truncate">${item.title}</span>
+                            <button onclick="deleteItem('${cat}', ${idx})" class="text-red-400 hover:text-red-300"><i class="fa-solid fa-trash"></i></button>
+                        </div>`;
+                    container.appendChild(card);
+                });
+            });
+        }
+        function openUploadModal(cat) {
+            document.getElementById('uploadCategory').value = cat;
+            document.getElementById('uploadModal').classList.remove('hidden');
+        }
+        function closeUploadModal() { document.getElementById('uploadModal').classList.add('hidden'); }
+        async function handleImageUpload(e) {
+            e.preventDefault();
+            const cat = document.getElementById('uploadCategory').value;
+            const files = document.getElementById('uploadFiles').files;
+            const title = document.getElementById('uploadTitle').value;
+            for (let file of files) {
+                const reader = new FileReader();
+                reader.onload = function(evt) {
+                    userGalleries[cat].push({ src: evt.target.result, title: title, desc: 'Ảnh đóng góp bởi người dùng' });
+                    renderAllGalleries();
+                };
+                reader.readAsDataURL(file);
+            }
+            closeUploadModal();
+        }
+        function deleteItem(cat, idx) {
+            userGalleries[cat].splice(idx, 1);
+            renderAllGalleries();
+        }
+
+        // Lightbox
+        function openLightbox(src, title, desc) {
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('lightboxTitle').textContent = title;
+            document.getElementById('lightboxDesc').textContent = desc;
+            document.getElementById('lightboxModal').classList.remove('hidden');
+        }
+        function closeLightbox() { document.getElementById('lightboxModal').classList.add('hidden'); }
+
+        // Đố vui
+        let quizAnswered = {};
+        function answerQuiz(q, correct, btn) {
+            document.querySelectorAll(`.quiz-opt-${q}`).forEach(b => b.classList.remove('bg-emerald-600', 'bg-rose-600'));
+            btn.classList.add(correct ? 'bg-emerald-600' : 'bg-rose-600');
+            quizAnswered[q] = correct;
+            const score = Object.values(quizAnswered).filter(Boolean).length;
+            document.getElementById('quizScoreBadge').textContent = `Điểm: ${score} / 3`;
+            document.getElementById('quizFeedback').innerHTML = score === 3 ? '🎉 Xuất sắc! Bạn đã trả lời đúng hết các câu hỏi về A Lưới!' : `Đã ghi nhận đáp án cho câu ${q}.`;
+        }
+
+        // Đăng ký tour
+        function handleExperienceForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('expName').value;
+            const act = document.getElementById('expActivity').value;
+            const box = document.getElementById('expSuccessBox');
+            box.classList.remove('hidden');
+            box.innerHTML = `🎉 Cảm ơn <strong>${name}</strong>! Yêu cầu đăng ký hoạt động "${act}" tại A Lưới đã được ghi nhận thành công!`;
+            e.target.reset();
+        }
+
+        // Xuất file HTML
+        function exportFullHtmlWithImages() {
+            const clone = document.documentElement.cloneNode(true);
+            clone.querySelector('#embedded-gallery-data').textContent = JSON.stringify(userGalleries);
+            const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'mien-di-san-a-luoi-hoan-chinh.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            document.getElementById('exportStatus').textContent = '✅ Đã tải xuống file HTML hoàn chỉnh kèm ảnh của bạn!';
+        }
+
+        document.addEventListener('DOMContentLoaded', initGalleries);
+    </script>
+</body>
+</html>
