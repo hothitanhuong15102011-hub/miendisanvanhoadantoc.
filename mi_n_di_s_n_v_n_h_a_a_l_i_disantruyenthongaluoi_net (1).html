@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIỀN DI SẢN VĂN HÓA VÀ GÌN GIỮ TRUYỀN THỐNG A LƯỚI | disantruyenthongaluoi.net</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Be Vietnam Pro & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tone.js cho hiệu ứng âm thanh cồng chiêng sống động -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        zeng: {
+                            red: '#B91C1C',
+                            crimson: '#991B1B',
+                            black: '#161414',
+                            gold: '#D97706',
+                            amber: '#F59E0B',
+                            ivory: '#FAF5EB',
+                            wood: '#451A03',
+                            forest: '#065F46'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Thiết lập cơ bản & Bảng màu truyền thống A Lưới */
+        body {
+            background-color: #FAF5EB;
+            color: #1A1A1A;
+            overflow-x: hidden;
+        }
+
+        /* Viền Thổ Cẩm Zèng A Lưới dọc 2 bên mép trang web (Hoa văn hình học, thoi & hạt cườm trắng trên nền đen-đỏ-vàng) */
+        .zeng-side-border-left,
+        .zeng-side-border-right {
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            width: 18px;
+            z-index: 45;
+            pointer-events: none;
+            background-color: #161414;
+            background-image: url("data:image/svg+xml,%3Csvg width='18' height='72' viewBox='0 0 18 72' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='18' height='72' fill='%23161414'/%3E%3C!-- Viền chỉ đỏ & vàng --%3E%3Crect x='1' y='0' width='2' height='72' fill='%23B91C1C'/%3E%3Crect x='15' y='0' width='2' height='72' fill='%23B91C1C'/%3E%3Crect x='3.5' y='0' width='1' height='72' fill='%23F59E0B'/%3E%3Crect x='13.5' y='0' width='1' height='72' fill='%23F59E0B'/%3E%3C!-- Họa tiết hình thoi & hạt cườm trắng đặc trưng Zèng Tà Ôi --%3E%3Cpolygon points='9,4 13,18 9,32 5,18' fill='%23B91C1C' stroke='%23FFFFFF' stroke-width='1.2' stroke-dasharray='2,1.5'/%3E%3Ccircle cx='9' cy='18' r='2' fill='%23F59E0B'/%3E%3Ccircle cx='9' cy='36' r='1.8' fill='%23FFFFFF'/%3E%3Cpolygon points='9,40 13,54 9,68 5,54' fill='%23D97706' stroke='%23FFFFFF' stroke-width='1.2' stroke-dasharray='2,1.5'/%3E%3Ccircle cx='9' cy='54' r='2' fill='%23B91C1C'/%3E%3Ccircle cx='9' cy='72' r='1.8' fill='%23FFFFFF'/%3E%3C/svg%3E");
+            background-repeat: repeat-y;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.45);
+        }
+
+        .zeng-side-border-left {
+            left: 0;
+            border-right: 1px solid #F59E0B;
+        }
+
+        .zeng-side-border-right {
+            right: 0;
+            border-left: 1px solid #F59E0B;
+        }
+
+        @media (min-width: 768px) {
+            .zeng-side-border-left,
+            .zeng-side-border-right {
+                width: 26px;
+                background-size: 26px 96px;
+            }
+        }
+
+        /* Dải phân cách thổ cẩm Zèng ngang */
+        .zeng-divider {
+            height: 24px;
+            width: 100%;
+            background-color: #161414;
+            background-image: url("data:image/svg+xml,%3Csvg width='96' height='24' viewBox='0 0 96 24' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='96' height='24' fill='%23161414'/%3E%3Crect x='0' y='1.5' width='96' height='2.5' fill='%23B91C1C'/%3E%3Crect x='0' y='20' width='96' height='2.5' fill='%23B91C1C'/%3E%3Crect x='0' y='5' width='96' height='1' fill='%23F59E0B'/%3E%3Crect x='0' y='18' width='96' height='1' fill='%23F59E0B'/%3E%3C!-- Hoa văn hình thoi hạt cườm --%3E%3Cpolygon points='24,6 38,12 24,18 10,12' fill='%23B91C1C' stroke='%23FFFFFF' stroke-width='1.3' stroke-dasharray='2.5,1.5'/%3E%3Ccircle cx='24' cy='12' r='2.2' fill='%23F59E0B'/%3E%3Ccircle cx='48' cy='12' r='2' fill='%23FFFFFF'/%3E%3Cpolygon points='72,6 86,12 72,18 58,12' fill='%23D97706' stroke='%23FFFFFF' stroke-width='1.3' stroke-dasharray='2.5,1.5'/%3E%3Ccircle cx='72' cy='12' r='2.2' fill='%23B91C1C'/%3E%3Ccircle cx='96' cy='12' r='2' fill='%23FFFFFF'/%3E%3Ccircle cx='0' cy='12' r='2' fill='%23FFFFFF'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+        }
+
+        /* Hiệu ứng thẻ di sản & ảnh */
+        .heritage-card {
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .heritage-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.08);
+        }
+
+        .zoom-img-container {
+            overflow: hidden;
+        }
+        .zoom-img-container img {
+            transition: transform 0.6s ease;
+        }
+        .heritage-card:hover .zoom-img-container img,
+        .zoom-img-container:hover img {
+            transform: scale(1.06);
+        }
+
+        /* Hiệu ứng rung nhẹ khi đánh cồng chiêng */
+        @keyframes gongPulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+            50% { transform: scale(1.05); box-shadow: 0 0 0 18px rgba(245, 158, 11, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+        }
+        .gong-active {
+            animation: gongPulse 0.8s ease-out;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-zeng-red selection:text-white">
+
+    <!-- Viền Thổ Cẩm Zèng Cố Định Hai Bên Mép Trang Web -->
+    <div class="zeng-side-border-left" aria-hidden="true"></div>
+    <div class="zeng-side-border-right" aria-hidden="true"></div>
+
+    <!-- Khung nội dung chính nằm gọn giữa 2 viền thổ cẩm -->
+    <div class="px-[18px] md:px-[26px]">
+
+        <!-- Thanh Trình Duyệt Tên Miền Mô Phỏng & Thông Tin Dự Án -->
+        <div class="bg-zeng-black text-amber-200 text-xs py-2 px-4 border-b border-amber-600/40 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-zeng-red/90 text-white px-2.5 py-0.5 rounded-full font-semibold tracking-wide">
+                    <i class="fa-solid fa-shield-halved text-[10px]"></i> CỔNG DI SẢN CHÍNH THỨC
+                </span>
+                <a href="#trang-chu" class="font-mono text-amber-300 hover:text-white underline decoration-amber-500/60 flex items-center gap-1.5">
+                    <i class="fa-solid fa-lock text-emerald-400 text-[10px]"></i>
+                    https://disantruyenthongaluoi.net
+                </a>
+            </div>
+            <div class="hidden sm:flex items-center gap-4 text-stone-300">
+                <span><i class="fa-solid fa-mountain-sun text-amber-400 mr-1"></i> Đại ngàn Trường Sơn - Thừa Thiên Huế</span>
+                <span><i class="fa-solid fa-award text-red-400 mr-1"></i> Bảo tồn bản sắc Tà Ôi • Cơ Tu • Pa Cô</span>
+            </div>
+        </div>
+
+        <!-- Thanh Điều Hướng Chính (Sticky Navbar) -->
+        <header class="sticky top-0 z-40 bg-zeng-black/95 backdrop-blur-md text-white border-b-2 border-zeng-gold shadow-lg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16 md:h-20">
+                    <!-- Logo & Tên miền -->
+                    <a href="#trang-chu" class="flex items-center gap-3 group">
+                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-xl bg-gradient-to-br from-zeng-red via-red-700 to-amber-600 p-0.5 shadow-md flex items-center justify-center border border-amber-300/60 group-hover:rotate-3 transition-transform">
+                            <!-- Biểu tượng hoa văn Zèng SVG -->
+                            <svg class="w-7 h-7 text-white" viewBox="0 0 32 32" fill="none">
+                                <polygon points="16,2 29,16 16,30 3,16" stroke="#FCD34D" stroke-width="2" fill="#991B1B"/>
+                                <polygon points="16,7 24,16 16,25 8,16" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="2,1.5" fill="none"/>
+                                <circle cx="16" cy="16" r="3" fill="#FBBF24"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-base md:text-lg tracking-wide text-amber-400 leading-tight">
+                                DI SẢN A LƯỚI
+                            </div>
+                            <div class="text-[11px] font-mono text-stone-300 tracking-wider">
+                                disantruyenthongaluoi.net
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Menu Desktop -->
+                    <nav class="hidden lg:flex items-center space-x-1 xl:space-x-2 text-sm font-medium">
+                        <a href="#trang-chu" class="px-3 py-2 rounded-lg hover:bg-zeng-red/80 text-amber-100 hover:text-white transition">Trang chủ</a>
+                        <a href="#nha-dai" class="px-3 py-2 rounded-lg hover:bg-amber-800/80 text-stone-200 hover:text-white transition">Nhà Dài</a>
+                        <a href="#cong-chieng" class="px-3 py-2 rounded-lg hover:bg-red-800/80 text-stone-200 hover:text-white transition">Cồng Chiêng</a>
+                        <a href="#det-zeng" class="px-3 py-2 rounded-lg hover:bg-zeng-red/80 text-stone-200 hover:text-white transition">Dệt Zèng</a>
+                        <a href="#du-lich-lich-su" class="px-3 py-2 rounded-lg hover:bg-emerald-800/80 text-stone-200 hover:text-white transition">Du Lịch & Lịch Sử</a>
+                        <a href="#trai-nghiem-nghe-nhan" class="ml-2 px-4 py-2 rounded-full bg-gradient-to-r from-zeng-red to-amber-600 hover:from-red-600 hover:to-amber-500 text-white font-semibold shadow-md transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-hands-holding-circle"></i> Trải Nghiệm & Nghệ Nhân
+                        </a>
+                    </nav>
+
+                    <!-- Nút mở menu Mobile -->
+                    <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-lg bg-stone-800 text-amber-300 hover:bg-stone-700 focus:outline-none" aria-label="Mở menu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Mobile Dropdown -->
+            <div id="mobile-menu" class="hidden lg:hidden bg-stone-900 border-t border-amber-600/30 px-4 pt-2 pb-4 space-y-1.5">
+                <a href="#trang-chu" class="block px-3 py-2.5 rounded-lg text-amber-300 font-semibold hover:bg-stone-800">Trang chủ</a>
+                <a href="#nha-dai" class="block px-3 py-2.5 rounded-lg text-stone-200 hover:bg-stone-800">1. Nhà Dài Truyền Thống</a>
+                <a href="#cong-chieng" class="block px-3 py-2.5 rounded-lg text-stone-200 hover:bg-stone-800">2. Di Sản Cồng Chiêng</a>
+                <a href="#det-zeng" class="block px-3 py-2.5 rounded-lg text-stone-200 hover:bg-stone-800">3. Zèng Truyền Thống A Lưới</a>
+                <a href="#du-lich-lich-su" class="block px-3 py-2.5 rounded-lg text-stone-200 hover:bg-stone-800">4. Du Lịch & Lịch Sử</a>
+                <a href="#trai-nghiem-nghe-nhan" class="block px-3 py-2.5 rounded-lg bg-gradient-to-r from-zeng-red to-amber-600 text-white font-semibold text-center mt-2">
+                    5. Trải Nghiệm & Đăng Ký Nghệ Nhân
+                </a>
+            </div>
+        </header>
+
+        <!-- ===================================================================== -->
+        <!-- PHẦN HERO / ĐỀ TÀI TRANG CHỦ                                         -->
+        <!-- ===================================================================== -->
+        <section id="trang-chu" class="relative min-h-[85vh] flex items-center justify-center overflow-hidden bg-zeng-black">
+            <!-- Ảnh phông nền Hero (Mặc định là hình ảnh dệt Zèng/văn hóa A Lưới rực rỡ, có thể thay bằng ảnh từ máy tính của người dùng) -->
+            <img id="hero-bg-image"
+                 src="https://imgcdn.tapchicongthuong.vn/thumb/w_1920/tcct-media/23/8/14/det-dzeng-a-luoi-di-san-phi-vat-the-quoc-gia_64d9971b90d1d.jpg"
+                 onerror="this.src='https://placehold.co/1600x900/7F1D1D/FDE68A?text=MIEN+DI+SAN+VAN+HOA+A+LUOI'"
+                 alt="Phông nền Miền Di Sản Văn Hóa A Lưới"
+                 class="absolute inset-0 w-full h-full object-cover object-center opacity-55 transition-all duration-700">
+
+            <!-- Lớp phủ gradient màu truyền thống A Lưới (Đỏ đô - Đen than - Vàng đồng) -->
+            <div class="absolute inset-0 bg-gradient-to-b from-zeng-black/80 via-red-950/65 to-zeng-black/90"></div>
+
+            <!-- Họa tiết hoa văn chìm trang trí -->
+            <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#F59E0B 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+            <!-- Công cụ chọn ảnh bìa cá nhân từ máy tính (Hỗ trợ file cục bộ của chủ sở hữu trang web) -->
+            <div class="absolute top-4 right-4 z-20 flex flex-col items-end gap-1.5">
+                <label for="custom-hero-upload" class="cursor-pointer inline-flex items-center gap-2 bg-zeng-black/85 hover:bg-zeng-red text-amber-200 hover:text-white border border-amber-400/70 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold shadow-xl backdrop-blur-md transition">
+                    <i class="fa-solid fa-image text-amber-400"></i>
+                    <span>Tải ảnh bìa của bạn lên (Chọn file từ máy)</span>
+                </label>
+                <input type="file" id="custom-hero-upload" accept="image/*" class="hidden">
+                <span id="upload-status-text" class="text-[11px] text-amber-200/90 bg-black/60 px-2.5 py-0.5 rounded-md backdrop-blur-sm">
+                    Hỗ trợ ghép trực tiếp ảnh từ thư mục Downloads của bạn
+                </span>
+            </div>
+
+            <!-- Nội dung trung tâm Hero -->
+            <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-8 py-16 text-center text-white">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zeng-red/90 border border-amber-400 text-amber-200 text-xs sm:text-sm font-bold tracking-widest uppercase mb-6 shadow-lg">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>Trang Thông Tin Di Sản Độc Quyền • disantruyenthongaluoi.net</span>
+                </div>
+
+                <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-300 drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)] mb-6">
+                    MIỀN DI SẢN VĂN HÓA VÀ GÌN GIỮ TRUYỀN THỐNG A LƯỚI
+                </h1>
+
+                <p class="max-w-3xl mx-auto text-base sm:text-lg md:text-xl text-stone-100 leading-relaxed font-normal mb-8 bg-black/35 backdrop-blur-sm p-4 sm:p-6 rounded-2xl border border-amber-500/30">
+                    Hành trình khám phá kho tàng văn hóa sống động của đồng bào <strong class="text-amber-300">Tà Ôi, Cơ Tu, Pa Cô, Pa Hy</strong> giữa đại ngàn Trường Sơn hùng vĩ — nơi nếp <em>Nhà dài</em> trầm mặc, tiếng <em>Cồng chiêng</em> ngân vang, sắc màu <em>Thổ cẩm Zèng</em> tinh xảo và những dấu ấn lịch sử hào hùng hòa quyện làm một.
+                </p>
+
+                <!-- Các nút hành động nhanh -->
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <a href="#nha-dai" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-zeng-red to-red-700 hover:from-red-600 hover:to-red-800 text-white font-bold text-sm sm:text-base shadow-xl border border-amber-400/50 transition flex items-center gap-2">
+                        <span>Khám Phá 4 Trụ Cột Di Sản</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a href="#trai-nghiem-nghe-nhan" class="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-zeng-black font-bold text-sm sm:text-base shadow-xl transition flex items-center gap-2">
+                        <i class="fa-solid fa-user-check"></i>
+                        <span>Đăng Ký Trải Nghiệm Với Nghệ Nhân</span>
+                    </a>
+                </div>
+
+                <!-- Thống kê biểu tượng văn hóa -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mt-12 text-left">
+                    <div class="bg-zeng-black/75 border border-amber-500/40 rounded-xl p-3.5 backdrop-blur-md">
+                        <div class="text-amber-400 font-serif font-bold text-xl sm:text-2xl">Nhà Dài</div>
+                        <div class="text-xs text-stone-300 mt-0.5">Biểu tượng cố kết cộng đồng</div>
+                    </div>
+                    <div class="bg-zeng-black/75 border border-red-500/40 rounded-xl p-3.5 backdrop-blur-md">
+                        <div class="text-red-400 font-serif font-bold text-xl sm:text-2xl">Cồng Chiêng</div>
+                        <div class="text-xs text-stone-300 mt-0.5">Thanh âm linh thiêng đại ngàn</div>
+                    </div>
+                    <div class="bg-zeng-black/75 border border-amber-400/50 rounded-xl p-3.5 backdrop-blur-md">
+                        <div class="text-yellow-300 font-serif font-bold text-xl sm:text-2xl">Thổ Cẩm Zèng</div>
+                        <div class="text-xs text-stone-300 mt-0.5">Di sản phi vật thể Quốc gia</div>
+                    </div>
+                    <div class="bg-zeng-black/75 border border-emerald-500/40 rounded-xl p-3.5 backdrop-blur-md">
+                        <div class="text-emerald-400 font-serif font-bold text-xl sm:text-2xl">Sinh Thái & Sử</div>
+                        <div class="text-xs text-stone-300 mt-0.5">Suối thác & Di tích Trường Sơn</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dải phân cách thổ cẩm Zèng -->
+        <div class="zeng-divider"></div>
+
+        <!-- ===================================================================== -->
+        <!-- PHẦN 1: NHÀ DÀI TRUYỀN THỐNG A LƯỚI (Tông màu ấm gỗ trầm & vàng đất)  -->
+        <!-- ===================================================================== -->
+        <section id="nha-dai" class="py-16 md:py-24 bg-gradient-to-b from-amber-50 via-orange-50/70 to-amber-100/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Tiêu đề chuyên mục -->
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-amber-900 text-amber-200 text-xs font-bold uppercase tracking-widest mb-3">
+                        Phần I • Kiến Trúc & Không Gian Cộng Đồng
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-amber-950 mb-4">
+                        NHÀ DÀI TRUYỀN THỐNG A LƯỚI
+                    </h2>
+                    <div class="w-24 h-1.5 bg-gradient-to-r from-amber-700 via-red-700 to-amber-700 mx-auto rounded-full"></div>
+                </div>
+
+                <!-- Nội dung & Ý nghĩa văn hóa -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+                    <div class="lg:col-span-6 bg-white/90 rounded-2xl p-6 sm:p-8 shadow-lg border-l-8 border-amber-800">
+                        <h3 class="font-serif text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2.5">
+                            <i class="fa-solid fa-house-chimney-window text-amber-700"></i>
+                            Kiến Trúc Độc Đáo Giữa Đại Ngàn
+                        </h3>
+                        <p class="text-stone-700 leading-relaxed mb-4">
+                            <strong>Nhà dài truyền thống</strong> của đồng bào Tà Ôi, Cơ Tu, Pa Cô ở vùng cao A Lưới không chỉ là nơi che nắng che mưa mà còn là một tác phẩm nghệ thuật kiến trúc dân gian độc đáo. Ngôi nhà được dựng hoàn toàn từ vật liệu tự nhiên của núi rừng Trường Sơn như gỗ kiền kiền, tre nứa, mây song và lợp bằng lá cọ, lá mây dày dặn giúp ấm áp vào mùa đông lạnh giá và mát mẻ vào mùa hè.
+                        </p>
+                        <p class="text-stone-700 leading-relaxed">
+                            Mỗi khi trong đại gia đình có thêm thành viên mới lập gia đình, ngôi nhà lại được nối dài thêm một gian. Trên các vì kèo, đầu hồi và cột cái thường được chạm khắc tinh xảo hình tượng chim muông, mặt trời, sừng trâu hay họa tiết thổ cẩm thể hiện khát vọng hòa hợp với thiên nhiên.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-6 bg-gradient-to-br from-amber-950 to-stone-900 text-amber-50 rounded-2xl p-6 sm:p-8 shadow-lg border border-amber-600/40">
+                        <h3 class="font-serif text-2xl font-bold text-amber-300 mb-4 flex items-center gap-2.5">
+                            <i class="fa-solid fa-heart-pulse text-red-400"></i>
+                            Ý Nghĩa Văn Hóa & Tâm Linh Sâu Sắc
+                        </h3>
+                        <ul class="space-y-3.5 text-stone-200 leading-relaxed">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-amber-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
+                                <span><strong>Sợi dây cố kết đại gia đình:</strong> Là mái ấm chung của nhiều thế hệ cùng chung sống dưới một nóc nhà, nơi ông bà trao truyền luật tục, sử thi và kỹ năng sống cho con cháu bên bếp lửa hồng.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-red-700 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
+                                <span><strong>Trung tâm sinh hoạt tín ngưỡng:</strong> Không gian thiêng liêng diễn ra các nghi lễ vòng đời, lễ cúng Giàng (trời đất), lễ mừng lúa mới và đón tiếp khách quý của bản làng.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-amber-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
+                                <span><strong>Biểu tượng tinh thần đoàn kết:</strong> Việc dựng một ngôi nhà dài cần sự chung tay góp sức của cả cộng đồng buôn làng, khẳng định tình đoàn kết keo sơn bền chặt.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Thư viện hình ảnh chọn lọc về Nhà Dài Truyền Thống A Lưới -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Ảnh 1 -->
+                    <div class="heritage-card bg-white rounded-2xl overflow-hidden shadow-md border border-amber-200 flex flex-col">
+                        <div class="zoom-img-container relative h-72 sm:h-80 cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                            <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdUSmtyqa4dK6ZlhvOvrapSUWBIXLWH10yOBETzFqcix0OkJOJ-kIhE6NVl3Oj_tUnZ6zeixYUzXgcM_YC7QE-09YyEC0J-nv96-U6E-ADBi-HmGO8hl2kUxBvMoW4Rw5l9lyrN9wh37Ew5SwqB5g?key=akZaS_KDwIeXuho5zOHb-Q"
+                                 onerror="this.src='https://placehold.co/800x550/78350F/FEF3C7?text=Kien+Truc+Nha+Dai+Truyen+Thong+A+Luoi'"
+                                 alt="Kiến trúc nhà dài truyền thống của đồng bào vùng cao A Lưới"
+                                 data-caption="Kiến trúc nhà dài truyền thống của đồng bào vùng cao A Lưới với mái lợp lá tự nhiên, kết cấu gỗ vững chãi hài hòa giữa núi rừng."
+                                 class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-amber-900/90 text-amber-200 text-xs font-semibold px-3 py-1 rounded-full">
+                                <i class="fa-solid fa-camera mr-1"></i> Kiến trúc nguyên bản
+                            </span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-serif text-xl font-bold text-amber-950 mb-2">Dáng Vóc Nhà Dài Giữa Đại Ngàn Trường Sơn</h4>
+                                <p class="text-sm text-stone-600 leading-relaxed">
+                                    Ngôi nhà dài truyền thống với kết cấu nhà sàn cao ráo, mái vòm uyển chuyển lợp lá rừng dày dặn, thể hiện trình độ chế tác thủ công tinh xảo và tư duy thích ứng tự nhiên tuyệt vời của đồng bào A Lưới.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ảnh 2 -->
+                    <div class="heritage-card bg-white rounded-2xl overflow-hidden shadow-md border border-amber-200 flex flex-col">
+                        <div class="zoom-img-container relative h-72 sm:h-80 cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                            <img src="https://media-cdn-v2.laodong.vn/Storage/newsportal/2019/1/10/651285/49589713_20650216935.jpg"
+                                 onerror="this.src='https://placehold.co/800x550/92400E/FEF3C7?text=Khong+Gian+Nha+San+Dai+A+Luoi'"
+                                 alt="Không gian sinh hoạt và kiến trúc nhà sàn dài truyền thống A Lưới"
+                                 data-caption="Không gian sinh hoạt cộng đồng ấm áp tại nhà sàn dài truyền thống A Lưới — nơi gắn kết các thế hệ và lưu giữ nếp sống bản địa."
+                                 class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-amber-900/90 text-amber-200 text-xs font-semibold px-3 py-1 rounded-full">
+                                <i class="fa-solid fa-people-roof mr-1"></i> Không gian văn hóa
+                            </span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-serif text-xl font-bold text-amber-950 mb-2">Không Gian Sinh Hoạt Chung Của Cộng Đồng</h4>
+                                <p class="text-sm text-stone-600 leading-relaxed">
+                                    Bên trong và hiên nhà dài là không gian mở rộng rãi phục vụ các buổi họp mặt buôn làng, trình diễn dân ca, dệt thổ cẩm và đón tiếp du khách đến tìm hiểu bản sắc văn hóa địa phương.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dải phân cách thổ cẩm Zèng -->
+        <div class="zeng-divider"></div>
+
+        <!-- ===================================================================== -->
+        <!-- PHẦN 2: DI SẢN CỒNG CHIÊNG A LƯỚI (Tông màu đồng vàng & đỏ lửa lễ hội) -->
+        <!-- ===================================================================== -->
+        <section id="cong-chieng" class="py-16 md:py-24 bg-gradient-to-br from-red-950 via-stone-900 to-amber-950 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Tiêu đề chuyên mục -->
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/20 border border-amber-400 text-amber-300 text-xs font-bold uppercase tracking-widest mb-3">
+                        Phần II • Âm Vang Lễ Hội & Tâm Linh
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-amber-300 mb-4">
+                        DI SẢN CỒNG CHIÊNG A LƯỚI
+                    </h2>
+                    <div class="w-24 h-1.5 bg-gradient-to-r from-amber-400 via-red-500 to-amber-400 mx-auto rounded-full"></div>
+                </div>
+
+                <!-- Nội dung & Tương tác đánh cồng chiêng -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-14">
+                    <div class="lg:col-span-7 space-y-4 text-stone-200 leading-relaxed">
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-amber-200">
+                            Tiếng Nói Của Thần Linh & Linh Hồn Đại Ngàn
+                        </h3>
+                        <p>
+                            Đối với đồng bào các dân tộc thiểu số ở A Lưới, <strong>Cồng chiêng</strong> là nhạc cụ thiêng liêng bậc nhất, được coi là cầu nối giữa con người với thế giới thần linh (Giàng) và tổ tiên. Mỗi chiếc chiêng, chiếc cồng đều mang một linh hồn riêng; khi hòa tấu tạo nên những thanh âm trầm hùng, vang vọng khắp núi rừng.
+                        </p>
+                        <p>
+                            Cồng chiêng hiện diện trong hầu hết các nghi lễ trọng đại như lễ hội <em>A Riêu Piing</em>, lễ mừng lúa mới, lễ kết nghĩa anh em, mừng nhà mới và các ngày hội đại đoàn kết. Ngày nay, các nghệ nhân cao tuổi tại A Lưới đang miệt mài sưu tầm các bộ chiêng cổ và mở lớp truyền dạy cho thế hệ trẻ để nhịp chiêng mãi ngân vang.
+                        </p>
+                    </div>
+
+                    <!-- Hộp tương tác: Gõ Cồng Chiêng Trực Tuyến -->
+                    <div class="lg:col-span-5 bg-gradient-to-b from-amber-900/50 to-red-950/70 border border-amber-400/50 rounded-2xl p-6 text-center shadow-2xl">
+                        <div class="text-xs uppercase tracking-widest text-amber-300 font-bold mb-2">
+                            <i class="fa-solid fa-volume-high mr-1"></i> Trải Nghiệm Âm Thanh Tương Tác
+                        </div>
+                        <h4 class="font-serif text-xl font-bold text-white mb-4">Chạm Để Ngân Vang Tiếng Chiêng A Lưới</h4>
+                        <div class="flex items-center justify-center gap-6 my-4">
+                            <button id="play-gong-1" onclick="playGongSound('deep', this)" class="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400 via-amber-600 to-amber-900 border-4 border-amber-200 shadow-lg flex flex-col items-center justify-center text-zeng-black font-extrabold hover:scale-105 active:scale-95 transition cursor-pointer">
+                                <span class="text-xs uppercase">Chiêng Cái</span>
+                                <span class="text-lg font-serif">BÙNG</span>
+                            </button>
+                            <button id="play-gong-2" onclick="playGongSound('high', this)" class="w-20 h-20 rounded-full bg-gradient-to-br from-amber-300 via-orange-500 to-red-800 border-4 border-amber-200 shadow-lg flex flex-col items-center justify-center text-white font-extrabold hover:scale-105 active:scale-95 transition cursor-pointer">
+                                <span class="text-[11px] uppercase">Chiêng Con</span>
+                                <span class="text-base font-serif">CHENG</span>
+                            </button>
+                        </div>
+                        <p class="text-xs text-amber-200/80">Nhấn vào mặt chiêng đồng để lắng nghe âm hưởng lễ hội vùng cao</p>
+                    </div>
+                </div>
+
+                <!-- 4 Hình ảnh chuẩn xác về Cồng Chiêng & Nhạc cụ truyền thống A Lưới -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Ảnh Cồng chiêng 1 -->
+                    <div class="heritage-card bg-stone-900/90 border border-amber-500/30 rounded-2xl overflow-hidden flex flex-col">
+                        <div class="zoom-img-container h-56 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                            <img src="https://media.vov.vn/sites/default/files/styles/large_watermark/public/2023-11/cac_loai_nhac_cu_truyen_thong_duoc_dong_bao_vung_cao_a_luoi_duoc_suu_tam_bao_ton.jpg"
+                                 onerror="this.src='https://placehold.co/600x450/991B1B/FDE68A?text=Bo+Cong+Chieng+Nhac+Cu+A+Luoi'"
+                                 alt="Bộ cồng chiêng và các loại nhạc cụ truyền thống vùng cao A Lưới"
+                                 data-caption="Bộ cồng chiêng và các loại nhạc cụ truyền thống quý giá được đồng bào vùng cao A Lưới dày công sưu tầm, gìn giữ và bảo tồn."
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-4 flex-1">
+                            <span class="text-[11px] font-bold uppercase text-amber-400">Bảo vật truyền đời</span>
+                            <h4 class="font-serif font-bold text-base text-white mt-1 mb-2">Bộ Cồng Chiêng & Nhạc Cụ Cổ</h4>
+                            <p class="text-xs text-stone-300 leading-relaxed">
+                                Những bộ cồng chiêng đồng cùng khèn bè, đàn ta lư được đồng bào A Lưới nâng niu sưu tầm, bảo tồn nguyên vẹn giá trị nguyên bản.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Ảnh Cồng chiêng 2 -->
+                    <div class="heritage-card bg-stone-900/90 border border-amber-500/30 rounded-2xl overflow-hidden flex flex-col">
+                        <div class="zoom-img-container h-56 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                            <img src="https://media.vov.vn/sites/default/files/styles/large_watermark/public/2023-11/ca_nguoi_cao_tuoi_va_lop_tre_tham_gia_bao_ton_van_hoa_truyen_thong.jpg"
+                                 onerror="this.src='https://placehold.co/600x450/991B1B/FDE68A?text=Truyen+Day+Cong+Chieng+A+Luoi'"
+                                 alt="Nghệ nhân cao tuổi truyền dạy cồng chiêng cho thế hệ trẻ A Lưới"
+                                 data-caption="Sự tiếp nối thế hệ: Nghệ nhân cao tuổi tận tâm truyền dạy kỹ thuật diễn tấu cồng chiêng và nhạc cụ dân tộc cho lớp trẻ A Lưới."
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-4 flex-1">
+                            <span class="text-[11px] font-bold uppercase text-amber-400">Trao truyền di sản</span>
+                            <h4 class="font-serif font-bold text-base text-white mt-1 mb-2">Nghệ Nhân & Lớp Trẻ Tiếp Nối</h4>
+                            <p class="text-xs text-stone-300 leading-relaxed">
+                                Các già làng, nghệ nhân cao tuổi trực tiếp hướng dẫn thanh thiếu niên cách thẩm âm, giữ nhịp cồng chiêng để mạch nguồn văn hóa không bao giờ đứt đoạn.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Ảnh Cồng chiêng 3 -->
+                    <div class="heritage-card bg-stone-900/90 border border-amber-500/30 rounded-2xl overflow-hidden flex flex-col">
+                        <div class="zoom-img-container h-56 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                            <img src="https://vnn.1cdn.vn/2023/11/07/uploads-2023-th-c3-a1ng-205-ng-c3-a0y_23-anh-untitled-20folder-201-36-20s.jpg"
+                                 onerror="this.src='https://placehold.co/600x450/991B1B/FDE68A?text=Dien+Tau+Cong+Chieng+A+Luoi'"
+                                 alt="Trình diễn cồng chiêng trong không gian văn hóa truyền thống A Lưới"
+                                 data-caption="Đội nghệ nhân cồng chiêng A Lưới trong trang phục thổ cẩm truyền thống rực rỡ biểu diễn tại ngày hội văn hóa."
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-4 flex-1">
+                            <span class="text-[11px] font-bold uppercase text-amber-400">Không gian lễ hội</span>
+                            <h4 class="font-serif font-bold text-base text-white mt-1 mb-2">Âm Vang Ngày Hội Bản Làng</h4>
+                            <p class="text-xs text-stone-300 leading-relaxed">
+                                Trong sắc đỏ đen rực rỡ của trang phục Zèng, đội cồng chiêng hòa nhịp tạo nên bầu không khí lễ hội rộn ràng, thiêng liêng nơi đại ngàn.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Ảnh Cồng chiêng 4 -->
+                    <div class="heritage-card bg-stone-900/90 border border-amber-500/30 rounded-2xl overflow-hidden flex flex-col">
+                        <div class="zoom-img-container h-56 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                            <img src="https://cdn.daidoanket.vn/w1200/uploaded/images/2025/12/10/2293014d-05ec-4041-bf42-2247728e1cac.jpg.avif"
+                                 onerror="this.src='https://placehold.co/600x450/991B1B/FDE68A?text=Nhip+Chieng+Gan+Ket+Cong+Dong'"
+                                 alt="Nhịp chiêng ngân vang gắn kết cộng đồng các dân tộc A Lưới"
+                                 data-caption="Nhịp chiêng ngân vang gắn kết cộng đồng các dân tộc anh em vùng cao A Lưới trong niềm tự hào bản sắc văn hóa."
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-4 flex-1">
+                            <span class="text-[11px] font-bold uppercase text-amber-400">Cộng đồng đoàn kết</span>
+                            <h4 class="font-serif font-bold text-base text-white mt-1 mb-2">Sức Sống Cồng Chiêng Đương Đại</h4>
+                            <p class="text-xs text-stone-300 leading-relaxed">
+                                Tiếng cồng chiêng tiếp tục ngân vang mạnh mẽ trong đời sống đương đại, trở thành điểm nhấn văn hóa thu hút du khách thập phương về với A Lưới.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dải phân cách thổ cẩm Zèng -->
+        <div class="zeng-divider"></div>
+
+        <!-- ===================================================================== -->
+        <!-- PHẦN 3: ZÈNG TRUYỀN THỐNG A LƯỚI - DI SẢN PHI VẬT THỂ QUỐC GIA        -->
+        <!-- ===================================================================== -->
+        <section id="det-zeng" class="py-16 md:py-24 bg-gradient-to-b from-red-50 via-amber-50 to-stone-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Tiêu đề chuyên mục -->
+                <div class="text-center max-w-4xl mx-auto mb-12">
+                    <span class="inline-block px-4 py-1 rounded-full bg-zeng-red text-white text-xs font-bold uppercase tracking-widest mb-3 shadow">
+                        Phần III • Di Sản Văn Hóa Phi Vật Thể Quốc Gia
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-zeng-red mb-4">
+                        ZÈNG TRUYỀN THỐNG A LƯỚI
+                    </h2>
+                    <p class="text-stone-700 text-base sm:text-lg leading-relaxed">
+                        Nghề dệt <strong>Zèng (Dèng)</strong> của người Tà Ôi ở A Lưới là nghệ thuật dệt thổ cẩm kết hợp <strong>đính hạt cườm trực tiếp trên khung cửi</strong> vô cùng độc đáo. Với gam màu chủ đạo <em>Đen (nền đất đại ngàn) – Đỏ (nhiệt huyết, sức sống) – Vàng (ánh sáng mặt trời) – Trắng (hạt cườm tinh khiết)</em>, mỗi tấm Zèng là một tác phẩm nghệ thuật chứa đựng tâm hồn người phụ nữ vùng cao.
+                    </p>
+                </div>
+
+                <!-- 5 Hình ảnh Zèng truyền thống A Lưới & Ý nghĩa chi tiết từng bức ảnh -->
+                <div class="space-y-8">
+                    <!-- Hàng trên: 2 ảnh nổi bật kích thước lớn -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Ảnh Zèng 1 -->
+                        <div class="heritage-card bg-white rounded-2xl overflow-hidden shadow-lg border-2 border-zeng-red/20 flex flex-col">
+                            <div class="zoom-img-container h-72 sm:h-80 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://imgcdn.tapchicongthuong.vn/thumb/w_1920/tcct-media/23/8/14/det-dzeng-a-luoi-di-san-phi-vat-the-quoc-gia_64d9971b90d1d.jpg"
+                                     onerror="this.src='https://placehold.co/800x550/B91C1C/FFFFFF?text=Det+Zeng+A+Luoi+Di+San+Quoc+Gia'"
+                                     alt="Nghề dệt Zèng A Lưới - Di sản văn hóa phi vật thể quốc gia"
+                                     data-caption="Nghề dệt Dèng (Zèng) A Lưới được công nhận là Di sản văn hóa phi vật thể quốc gia, khẳng định giá trị trường tồn của tinh hoa thủ công truyền thống người Tà Ôi."
+                                     class="w-full h-full object-cover">
+                                <div class="absolute top-3 left-3 bg-zeng-red text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                    Bức ảnh 01 • Vinh danh Di sản
+                                </div>
+                            </div>
+                            <div class="p-6 flex-1 bg-gradient-to-br from-white to-red-50/50">
+                                <h3 class="font-serif text-xl font-bold text-zeng-red mb-2">
+                                    Niềm Tự Hào Di Sản Văn Hóa Phi Vật Thể Quốc Gia
+                                </h3>
+                                <p class="text-sm text-stone-700 leading-relaxed">
+                                    <strong class="text-zeng-black">Ý nghĩa bức ảnh:</strong> Khẳng định vị thế và giá trị trường tồn của nghề dệt Zèng truyền thống người Tà Ôi tại A Lưới khi được Bộ Văn hóa, Thể thao và Du lịch ghi danh vào Danh mục Di sản văn hóa phi vật thể quốc gia. Từng đường dệt kết tinh trí tuệ dân gian qua bao thế hệ.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Ảnh Zèng 2 -->
+                        <div class="heritage-card bg-white rounded-2xl overflow-hidden shadow-lg border-2 border-amber-500/30 flex flex-col">
+                            <div class="zoom-img-container h-72 sm:h-80 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://tapchivietnamhuongsac.vn/stores/news_dataimages/2026/032026/19/14/420260319144909.webp?rt=20260319144909"
+                                     onerror="this.src='https://placehold.co/800x550/92400E/FEF3C7?text=Nghe+Nhan+Det+Zeng+Dinh+Hat+Cuom'"
+                                     alt="Đôi bàn tay nghệ nhân Tà Ôi tỉ mỉ đính hạt cườm trên khung dệt Zèng"
+                                     data-caption="Đôi bàn tay khéo léo của nghệ nhân người Tà Ôi tỉ mỉ đính từng hạt cườm trắng lên khung cửi, gửi gắm tâm hồn và khát vọng bình yên vào từng đường dệt."
+                                     class="w-full h-full object-cover">
+                                <div class="absolute top-3 left-3 bg-amber-700 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                    Bức ảnh 02 • Kỹ thuật độc bản
+                                </div>
+                            </div>
+                            <div class="p-6 flex-1 bg-gradient-to-br from-white to-amber-50/50">
+                                <h3 class="font-serif text-xl font-bold text-amber-900 mb-2">
+                                    Bàn Tay Vàng & Nghệ Thuật Đính Cườm Trên Khung Cửi
+                                </h3>
+                                <p class="text-sm text-stone-700 leading-relaxed">
+                                    <strong class="text-zeng-black">Ý nghĩa bức ảnh:</strong> Tôn vinh sự kiên nhẫn và đôi bàn tay tài hoa của người phụ nữ Tà Ôi. Khác với thổ cẩm thông thường chỉ thêu sau khi dệt, nghệ nhân Zèng luồn từng hạt cườm chì, cườm trắng trực tiếp vào sợi dọc ngay trong quá trình dệt để tạo hoa văn nổi 3D sống động.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hàng dưới: 3 ảnh chi tiết hoa văn, truyền nghề & thời trang -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Ảnh Zèng 3 -->
+                        <div class="heritage-card bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200 flex flex-col">
+                            <div class="zoom-img-container h-64 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://media-cdn-v2.laodong.vn/storage/newsportal/2022/12/14/1127373/Det-Zeng-3.jpg"
+                                     onerror="this.src='https://placehold.co/600x450/161414/F59E0B?text=Hoa+Van+Tho+Cam+Zeng'"
+                                     alt="Họa tiết hoa văn đặc trưng trên tấm thổ cẩm Zèng A Lưới"
+                                     data-caption="Sự phong phú của các họa tiết hoa văn hình học, cây cỏ, núi rừng đại ngàn được tái hiện sống động qua sắc đỏ, đen, vàng và hạt cườm trắng."
+                                     class="w-full h-full object-cover">
+                                <div class="absolute top-3 left-3 bg-zeng-black/85 text-amber-300 text-xs font-bold px-2.5 py-1 rounded-full">
+                                    Bức ảnh 03 • Ngôn ngữ hoa văn
+                                </div>
+                            </div>
+                            <div class="p-5 flex-1">
+                                <h4 class="font-serif text-lg font-bold text-zeng-black mb-2">Vũ Trụ Quan Qua Từng Đường Hoa Văn</h4>
+                                <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                                    <strong class="text-zeng-red">Ý nghĩa bức ảnh:</strong> Mỗi họa tiết hình thoi, đường zích-zắc, hình cây cối, chim muông trên tấm Zèng đều mang thông điệp cầu mưa thuận gió hòa, mùa màng bội thu và lòng biết ơn thiên nhiên Trường Sơn.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Ảnh Zèng 4 -->
+                        <div class="heritage-card bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200 flex flex-col">
+                            <div class="zoom-img-container h-64 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://media-cdn-v2.laodong.vn/Storage/NewsPortal/2022/12/14/1127373/Det-Zeng-2.jpg"
+                                     onerror="this.src='https://placehold.co/600x450/B91C1C/FEF3C7?text=Truyen+Nghe+Det+Zeng'"
+                                     alt="Giữ lửa nghề dệt Zèng truyền thống trong cộng đồng A Lưới"
+                                     data-caption="Sức sống bền bỉ của làng nghề truyền thống khi các thế hệ phụ nữ A Lưới cùng ngồi bên khung dệt, tiếp nối ngọn lửa di sản của cha ông."
+                                     class="w-full h-full object-cover">
+                                <div class="absolute top-3 left-3 bg-zeng-black/85 text-amber-300 text-xs font-bold px-2.5 py-1 rounded-full">
+                                    Bức ảnh 04 • Sức sống làng nghề
+                                </div>
+                            </div>
+                            <div class="p-5 flex-1">
+                                <h4 class="font-serif text-lg font-bold text-zeng-black mb-2">Giữ Lửa Nghề Dệt Qua Các Thế Hệ</h4>
+                                <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                                    <strong class="text-zeng-red">Ý nghĩa bức ảnh:</strong> Phản ánh sinh động tinh thần gắn kết trong các hợp tác xã dệt thổ cẩm tại A Lưới — nơi người mẹ dạy con gái từng đường thoi, vừa bảo tồn di sản vừa tạo sinh kế bền vững cho đồng bào.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Ảnh Zèng 5 -->
+                        <div class="heritage-card bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200 flex flex-col">
+                            <div class="zoom-img-container h-64 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://icdn.dantri.com.vn/thumb_w/1280/2019/05/15/minh-hanh-11-1557912560931.jpg"
+                                     onerror="this.src='https://placehold.co/600x450/D97706/FFFFFF?text=Tho+Cam+Zeng+Tren+San+Dien+Thoi+Trang'"
+                                     alt="Thổ cẩm Zèng A Lưới tỏa sáng trên sàn diễn thời trang"
+                                     data-caption="Thổ cẩm Zèng A Lưới bước lên sàn diễn thời trang hiện đại (qua bộ sưu tập của NTK Minh Hạnh), đưa bản sắc vùng cao vươn xa ra thế giới."
+                                     class="w-full h-full object-cover">
+                                <div class="absolute top-3 left-3 bg-zeng-black/85 text-amber-300 text-xs font-bold px-2.5 py-1 rounded-full">
+                                    Bức ảnh 05 • Vươn tầm quốc tế
+                                </div>
+                            </div>
+                            <div class="p-5 flex-1">
+                                <h4 class="font-serif text-lg font-bold text-zeng-black mb-2">Zèng A Lưới Tỏa Sáng Trên Sàn Diễn Thời Trang</h4>
+                                <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                                    <strong class="text-zeng-red">Ý nghĩa bức ảnh:</strong> Minh chứng cho sức sống vượt thời gian của thổ cẩm Zèng khi được các nhà thiết kế nổi tiếng (như NTK Minh Hạnh) thổi hồn vào thời trang cao cấp, đưa tinh hoa A Lưới chinh phục bạn bè quốc tế.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dải phân cách thổ cẩm Zèng -->
+        <div class="zeng-divider"></div>
+
+        <!-- ===================================================================== -->
+        <!-- PHẦN 4: DU LỊCH SINH THÁI, HOMESTAY VÀ DI TÍCH LỊCH SỬ A LƯỚI        -->
+        <!-- ===================================================================== -->
+        <section id="du-lich-lich-su" class="py-16 md:py-24 bg-gradient-to-b from-emerald-950 via-teal-950 to-stone-900 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Tiêu đề chuyên mục -->
+                <div class="text-center max-w-4xl mx-auto mb-14">
+                    <span class="inline-block px-4 py-1 rounded-full bg-emerald-500/20 border border-emerald-400 text-emerald-300 text-xs font-bold uppercase tracking-widest mb-3">
+                        Phần IV • Thiên Nhiên Hùng Vĩ & Dấu Ấn Hào Hùng
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-emerald-300 mb-4">
+                        DU LỊCH SINH THÁI & LỊCH SỬ A LƯỚI
+                    </h2>
+                    <p class="text-stone-300 text-base sm:text-lg leading-relaxed">
+                        Được mệnh danh là <em>"Đà Lạt của xứ Huế"</em> với khí hậu mát mẻ quanh năm, A Lưới sở hữu hệ thống suối thác nguyên sơ kỳ vĩ, những nếp homestay đậm tình người bản địa cùng những địa danh lịch sử vang danh trên tuyến đường Trường Sơn huyền thoại.
+                    </p>
+                </div>
+
+                <!-- NHÓM A: DU LỊCH SINH THÁI A LƯỚI -->
+                <div class="mb-16">
+                    <div class="flex items-center gap-3 mb-6 border-b border-emerald-700/60 pb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-white">A. Hệ Thống Khu Du Lịch Sinh Thái Suối Thác A Lưới</h3>
+                            <p class="text-xs sm:text-sm text-emerald-300">Khám phá vẻ đẹp hoang sơ của những dòng suối ngọc giữa đại ngàn</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Điểm sinh thái 1: Suối Pâr Le -->
+                        <div class="heritage-card bg-stone-900/90 border border-emerald-500/30 rounded-2xl overflow-hidden flex flex-col">
+                            <div class="zoom-img-container h-52 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://khamphahue.com.vn/Portals/0/KhamPhaHue_ThiHTH/DuLichALuoi/KhamPhaHue_DuLichALuoi2.jpg"
+                                     onerror="this.src='https://placehold.co/600x420/065F46/D1FAE5?text=Suoi+Par+Le+Hong+Ha+A+Luoi'"
+                                     alt="Khu du lịch sinh thái Suối Pâr Le - Hồng Hạ, A Lưới"
+                                     data-caption="Khu du lịch sinh thái Suối Pâr Le (xã Hồng Hạ, A Lưới) nổi tiếng với làn nước xanh ngọc bích mát lạnh và những chòi lá ven suối thơ mộng."
+                                     class="w-full h-full object-cover">
+                                <span class="absolute bottom-2 left-2 bg-emerald-800/90 text-emerald-100 text-[11px] font-semibold px-2.5 py-0.5 rounded-md">
+                                    <i class="fa-solid fa-location-dot mr-1"></i> Xã Hồng Hạ, A Lưới
+                                </span>
+                            </div>
+                            <div class="p-4 flex-1">
+                                <h4 class="font-serif font-bold text-lg text-emerald-300 mb-1.5">KDL Sinh Thái Suối Pâr Le</h4>
+                                <p class="text-xs text-stone-300 leading-relaxed">
+                                    Nằm bên dòng sông Bồ thơ mộng tại xã Hồng Hạ, Suối Pâr Le hấp dẫn du khách bởi làn nước trong vắt nhìn tận đáy, bãi đá cuội tự nhiên và ẩm thực gà nướng, cơm lam đặc sản.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Điểm sinh thái 2: Thác A Nôr -->
+                        <div class="heritage-card bg-stone-900/90 border border-emerald-500/30 rounded-2xl overflow-hidden flex flex-col">
+                            <div class="zoom-img-container h-52 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://khamphahue.com.vn/Portals/0/KhamPhaHue_ThiHTH/DuLichALuoi/KhamPhaHue_DuLichALuoi13.jpg"
+                                     onerror="this.src='https://placehold.co/600x420/065F46/D1FAE5?text=Thac+A+Nor+Hong+Kim+A+Luoi'"
+                                     alt="Thác A Nôr - Tuyệt tác thiên nhiên hùng vĩ tại Hồng Kim, A Lưới"
+                                     data-caption="Khu du lịch sinh thái Thác A Nôr (xã Hồng Kim, A Lưới) với 3 tầng thác liên hoàn đổ xuống giữa rừng nguyên sinh xanh thẳm."
+                                     class="w-full h-full object-cover">
+                                <span class="absolute bottom-2 left-2 bg-emerald-800/90 text-emerald-100 text-[11px] font-semibold px-2.5 py-0.5 rounded-md">
+                                    <i class="fa-solid fa-location-dot mr-1"></i> Xã Hồng Kim, A Lưới
+                                </span>
+                            </div>
+                            <div class="p-4 flex-1">
+                                <h4 class="font-serif font-bold text-lg text-emerald-300 mb-1.5">KDL Sinh Thái Thác A Nôr</h4>
+                                <p class="text-xs text-stone-300 leading-relaxed">
+                                    Được ví như dải lụa trắng vắt ngang đại ngàn Hồng Kim, Thác A Nôr sở hữu 3 tầng thác hùng vĩ tung bọt trắng xóa quanh năm cùng không gian văn hóa cộng đồng của người Pa Cô.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Điểm sinh thái 3: Suối A Lin -->
+                        <div class="heritage-card bg-stone-900/90 border border-emerald-500/30 rounded-2xl overflow-hidden flex flex-col">
+                            <div class="zoom-img-container h-52 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://tourdanangcity.vn/wp-content/uploads/2024/01/suoi-alin-9.jpg"
+                                     onerror="this.src='https://placehold.co/600x420/065F46/D1FAE5?text=Suoi+A+Lin+A+Luoi'"
+                                     alt="Khu du lịch sinh thái Suối A Lin - Hồng Trung, A Lưới"
+                                     data-caption="Khu du lịch sinh thái Suối A Lin (xã Hồng Trung, A Lưới) – điểm dừng chân giải nhiệt lý tưởng mang đậm vẻ đẹp nguyên sơ miền sơn cước."
+                                     class="w-full h-full object-cover">
+                                <span class="absolute bottom-2 left-2 bg-emerald-800/90 text-emerald-100 text-[11px] font-semibold px-2.5 py-0.5 rounded-md">
+                                    <i class="fa-solid fa-location-dot mr-1"></i> Xã Hồng Trung, A Lưới
+                                </span>
+                            </div>
+                            <div class="p-4 flex-1">
+                                <h4 class="font-serif font-bold text-lg text-emerald-300 mb-1.5">KDL Sinh Thái Suối A Lin</h4>
+                                <p class="text-xs text-stone-300 leading-relaxed">
+                                    Tọa lạc dọc tuyến đường Hồ Chí Minh hùng vĩ, Suối A Lin nổi bật với các ghềnh đá kỳ thú, hồ tắm tự nhiên rộng lớn và tán rừng cổ thụ rợp bóng mát lành.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Điểm sinh thái 4: Điểm du lịch sinh thái cộng đồng Căn Te -->
+                        <div class="heritage-card bg-stone-900/90 border border-emerald-500/30 rounded-2xl overflow-hidden flex flex-col">
+                            <div class="zoom-img-container h-52 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://khamphahue.com.vn/Portals/0/DuLich/DiemThamQuan/DiemDuLichSinhThaiCanTe/DuLichCongDong_DiemDuLichSinhThai_Can-te-2-Huong-Phong-a-Luoi_1.jpg?ver=2025-05-12-153946-580"
+                                     onerror="this.src='https://placehold.co/600x420/065F46/D1FAE5?text=Diem+Du+Lich+Sinh+Thai+Can+Te'"
+                                     alt="Điểm du lịch sinh thái cộng đồng Căn Te - Hương Phong, A Lưới"
+                                     data-caption="Điểm du lịch sinh thái cộng đồng Căn Te (xã Hương Phong, A Lưới) – mô hình du lịch xanh gắn liền với bảo tồn văn hóa bản địa."
+                                     class="w-full h-full object-cover">
+                                <span class="absolute bottom-2 left-2 bg-emerald-800/90 text-emerald-100 text-[11px] font-semibold px-2.5 py-0.5 rounded-md">
+                                    <i class="fa-solid fa-location-dot mr-1"></i> Xã Hương Phong, A Lưới
+                                </span>
+                            </div>
+                            <div class="p-4 flex-1">
+                                <h4 class="font-serif font-bold text-lg text-emerald-300 mb-1.5">Du Lịch Sinh Thái Căn Te</h4>
+                                <p class="text-xs text-stone-300 leading-relaxed">
+                                    Điểm du lịch sinh thái cộng đồng Căn Te tại Hương Phong mang đến trải nghiệm tắm suối thiên nhiên kết hợp giao lưu văn nghệ truyền thống và thưởng thức sản vật địa phương.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NHÓM B & C: DI TÍCH LỊCH SỬ A LƯỚI & HOMESTAY CỘNG ĐỒNG -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <!-- Mục B: Di tích lịch sử A Lưới (Sân bay A So & các di tích khác) -->
+                    <div class="lg:col-span-6 bg-stone-900/95 border border-amber-500/40 rounded-2xl p-6 flex flex-col justify-between shadow-xl">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-xl bg-amber-600 flex items-center justify-center text-white">
+                                    <i class="fa-solid fa-monument"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-amber-300">B. Di Tích Lịch Sử Hào Hùng A Lưới</h3>
+                                    <p class="text-xs text-stone-400">Địa chỉ đỏ giáo dục truyền thống cách mạng</p>
+                                </div>
+                            </div>
+
+                            <!-- Ảnh Sân bay A So -->
+                            <div class="zoom-img-container h-64 rounded-xl overflow-hidden relative mb-4 cursor-pointer border border-amber-500/30" onclick="openLightbox(this.querySelector('img'))">
+                                <img src="https://huesmiletravel.com.vn/wp-content/uploads/2025/09/San-bay-A-So.jpg"
+                                     onerror="this.src='https://placehold.co/800x500/78350F/FDE68A?text=Di+Tich+Lich+Su+San+Bay+A+So'"
+                                     alt="Di tích lịch sử Sân bay A So - A Lưới"
+                                     data-caption="Di tích lịch sử Sân bay A So (xã Đông Sơn, A Lưới) – chứng tích lịch sử quan trọng ghi dấu chiến công oanh liệt của quân và dân ta trên chiến trường Trị Thiên Huế."
+                                     class="w-full h-full object-cover">
+                                <span class="absolute top-3 left-3 bg-zeng-red text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                    Di tích Quốc gia • Sân bay A So
+                                </span>
+                            </div>
+
+                            <h4 class="font-serif text-lg font-bold text-white mb-2">Di Tích Lịch Sử Sân Bay A So (Xã Đông Sơn)</h4>
+                            <p class="text-sm text-stone-300 leading-relaxed mb-4">
+                                Sân bay A So nằm tại thung lũng A Lưới từng là căn cứ quân sự chiến lược quan trọng trong kháng chiến chống Mỹ. Chiến thắng giải phóng A So năm 1966 đã mở toang cánh cửa hành lang vận chuyển chiến lược đường Hồ Chí Minh chi viện cho chiến trường miền Nam.
+                            </p>
+                        </div>
+
+                        <!-- Các di tích lịch sử nổi tiếng khác của A Lưới -->
+                        <div class="bg-black/50 rounded-xl p-4 border border-stone-700">
+                            <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">
+                                <i class="fa-solid fa-landmark-flag mr-1"></i> Hệ thống các di tích lịch sử tiêu biểu khác tại A Lưới:
+                            </div>
+                            <ul class="text-xs text-stone-300 space-y-1.5">
+                                <li>• <strong>Di tích lịch sử Đồi A Bia (Hamburger Hill):</strong> Chứng tích chiến đấu kiên cường của quân giải phóng tại xã Hồng Bắc.</li>
+                                <li>• <strong>Đường Hồ Chí Minh nhánh Tây & Địa đạo Động So:</strong> Tuyến huyết mạch huyền thoại xuyên dãy Trường Sơn.</li>
+                                <li>• <strong>Chiến khu Dương Hòa & Đồn Tà Bạt:</strong> Những địa danh ghi dấu tinh thần quật khởi của đồng bào các dân tộc A Lưới.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Mục C: Trải nghiệm Homestay Cộng đồng A Lưới -->
+                    <div class="lg:col-span-6 bg-stone-900/95 border border-teal-500/40 rounded-2xl p-6 flex flex-col justify-between shadow-xl">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-xl bg-teal-600 flex items-center justify-center text-white">
+                                    <i class="fa-solid fa-bed"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-teal-300">C. Trải Nghiệm Homestay Cộng Đồng A Lưới</h3>
+                                    <p class="text-xs text-stone-400">Lưu trú cùng người bản địa, sống trọn nhịp thở vùng cao</p>
+                                </div>
+                            </div>
+
+                            <p class="text-sm text-stone-300 leading-relaxed mb-4">
+                                Nghỉ dưỡng tại các homestay của người dân bản địa A Lưới giúp du khách hòa mình trọn vẹn vào nếp sống nhà sàn truyền thống, thưởng thức rượu cần, bánh A Quát và lắng nghe những câu chuyện văn hóa bên bếp lửa ấm.
+                            </p>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <!-- Homestay 1 -->
+                                <div class="heritage-card bg-stone-800/90 rounded-xl overflow-hidden border border-stone-700">
+                                    <div class="zoom-img-container h-48 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                        <img src="https://media-cdn-v2.laodong.vn/storage/newsportal/2023/10/6/1251188/Homestay-Cua-Nguoi-T-01.jpg"
+                                             onerror="this.src='https://placehold.co/600x450/115E59/CCFBF1?text=Homestay+Nguoi+Ta+Oi+A+Luoi'"
+                                             alt="Homestay truyền thống của đồng bào Tà Ôi tại A Lưới"
+                                             data-caption="Homestay của đồng bào Tà Ôi tại A Lưới – lưu giữ kiến trúc nhà sàn truyền thống ấm cúng, mộc mạc và đậm đà bản sắc."
+                                             class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="p-3.5">
+                                        <h4 class="font-serif font-bold text-base text-teal-200 mb-1">Homestay Đồng Bào Tà Ôi</h4>
+                                        <p class="text-xs text-stone-300 leading-relaxed">
+                                            Không gian nhà sàn gỗ truyền thống sạch đẹp, mang đến trải nghiệm ngủ nhà sàn, mặc trang phục Zèng và giao lưu văn nghệ bản làng.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Homestay 2 -->
+                                <div class="heritage-card bg-stone-800/90 rounded-xl overflow-hidden border border-stone-700">
+                                    <div class="zoom-img-container h-48 relative cursor-pointer" onclick="openLightbox(this.querySelector('img'))">
+                                        <img src="https://ohdidi.vn/uploads/static/HOMES/hue/ngoc_tram_homestay/ngoc_tram_homestay_1.jpg"
+                                             onerror="this.src='https://placehold.co/600x450/115E59/CCFBF1?text=Ngoc+Tram+Homestay+A+Luoi'"
+                                             alt="Ngọc Trâm Homestay A Lưới"
+                                             data-caption="Ngọc Trâm Homestay A Lưới – điểm dừng chân nghỉ dưỡng gần gũi thiên nhiên, tiện nghi và thấm đẫm lòng mến khách vùng cao."
+                                             class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="p-3.5">
+                                        <h4 class="font-serif font-bold text-base text-teal-200 mb-1">Ngọc Trâm Homestay A Lưới</h4>
+                                        <p class="text-xs text-stone-300 leading-relaxed">
+                                            Không gian lưu trú ấm áp giữa khung cảnh núi đồi thanh bình, lý tưởng cho du khách nghỉ ngơi trong hành trình khám phá di sản A Lưới.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 pt-3 border-t border-stone-700/80 flex items-center justify-between text-xs text-teal-300">
+                            <span><i class="fa-solid fa-utensils mr-1"></i> Đặc sản: Cơm lam, gà đồi, thịt gác bếp, bánh A Quát</span>
+                            <a href="#trai-nghiem-nghe-nhan" class="underline font-semibold hover:text-white">Đặt lịch trải nghiệm →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dải phân cách thổ cẩm Zèng -->
+        <div class="zeng-divider"></div>
+
+        <!-- ===================================================================== -->
+        <!-- PHẦN 5: TRẢI NGHIỆM KHÁM PHÁ & ĐĂNG KÝ GẶP GỠ NGHỆ NHÂN               -->
+        <!-- ===================================================================== -->
+        <section id="trai-nghiem-nghe-nhan" class="py-16 md:py-24 bg-gradient-to-b from-zeng-ivory via-amber-50 to-red-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Tiêu đề -->
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <span class="inline-block px-4 py-1 rounded-full bg-zeng-black text-amber-300 text-xs font-bold uppercase tracking-widest mb-3">
+                        Phần V • Kết Nối & Hành Trình Thực Tế
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-extrabold text-zeng-black mb-4">
+                        TRẢI NGHIỆM A LƯỚI & HỌC CÙNG NGHỆ NHÂN
+                    </h2>
+                    <p class="text-stone-700 text-base sm:text-lg">
+                        Lên kế hoạch cho chuyến du hành về miền di sản hoặc đăng ký tham gia các lớp trải nghiệm thực tế cùng những nghệ nhân nắm giữ hồn cốt văn hóa A Lưới.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    <!-- Cột Trái: Gợi ý Lịch trình Du lịch Trải nghiệm Tương tác (Tab) -->
+                    <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 shadow-xl border-2 border-amber-300/60">
+                        <div class="flex items-center gap-2.5 text-zeng-red font-bold text-sm uppercase tracking-wider mb-2">
+                            <i class="fa-solid fa-compass"></i> Cẩm Nang Khám Phá Tương Tác
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-zeng-black mb-5">
+                            Hành Trình Gợi Ý Về Miền Di Sản A Lưới
+                        </h3>
+
+                        <!-- Nút chuyển đổi Tab lịch trình -->
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <button onclick="switchItinerary('tab-2n1d', this)" class="itinerary-tab active-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-zeng-red text-white shadow transition cursor-pointer">
+                                Tour 2 Ngày 1 Đêm
+                            </button>
+                            <button onclick="switchItinerary('tab-nghe-nhan', this)" class="itinerary-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition cursor-pointer">
+                                Workshop Dệt Zèng & Chiêng
+                            </button>
+                            <button onclick="switchItinerary('tab-sinh-thai', this)" class="itinerary-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-stone-100 text-stone-700 hover:bg-emerald-100 transition cursor-pointer">
+                                Khám Phá Suối Thác & Sử
+                            </button>
+                        </div>
+
+                        <!-- Nội dung Tab 1 -->
+                        <div id="tab-2n1d" class="itinerary-content space-y-4">
+                            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+                                <div class="font-bold text-amber-900 text-sm mb-1"><i class="fa-solid fa-sun text-amber-600 mr-1.5"></i> Ngày 1: Cung đường Trường Sơn – Làng Dệt Zèng – Đêm Cồng Chiêng</div>
+                                <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                    Xuất phát từ TP. Huế theo Quốc lộ 49 lên A Lưới. Tham quan <strong>Di tích Sân bay A So</strong>, nhận phòng tại <strong>Ngọc Trâm Homestay</strong> hoặc <strong>Homestay người Tà Ôi</strong>. Chiều trải nghiệm tự tay dệt Zèng cùng nghệ nhân. Tối giao lưu lửa trại, thưởng thức cơm lam và nghe cồng chiêng tại <strong>Nhà Dài</strong>.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+                                <div class="font-bold text-emerald-900 text-sm mb-1"><i class="fa-solid fa-water text-emerald-600 mr-1.5"></i> Ngày 2: Thác A Nôr – Suối Pâr Le – Chợ Phiên Vùng Cao</div>
+                                <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                    Sáng đón bình minh mờ sương A Lưới, tham quan <strong>Thác A Nôr</strong> hùng vĩ. Trưa nghỉ ngơi và tắm suối tại <strong>KDL sinh thái Suối Pâr Le</strong> hoặc <strong>Căn Te</strong>, mua sắm thổ cẩm Zèng làm quà trước khi trở về.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Nội dung Tab 2 -->
+                        <div id="tab-nghe-nhan" class="itinerary-content hidden space-y-4">
+                            <div class="p-4 rounded-2xl bg-red-50 border border-red-200">
+                                <div class="font-bold text-zeng-red text-sm mb-1"><i class="fa-solid fa-hands mr-1.5"></i> Trải Nghiệm Thực Hành Dệt Thổ Cẩm Zèng</div>
+                                <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                    Học cách phân biệt các loại hoa văn cổ truyền của người Tà Ôi, thực hành luồn hạt cườm trắng và dệt một dải vòng tay Zèng mang dấu ấn cá nhân dưới sự hướng dẫn trực tiếp của nghệ nhân làng nghề.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+                                <div class="font-bold text-amber-900 text-sm mb-1"><i class="fa-solid fa-drum mr-1.5"></i> Lớp Nhập Môn Diễn Tấu Cồng Chiêng & Dân Ca</div>
+                                <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                    Tìm hiểu cấu tạo bộ cồng chiêng cổ, học nhịp đánh chiêng mừng khách và điệu múa A Za truyền thống trong không gian nhà sàn dài.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Nội dung Tab 3 -->
+                        <div id="tab-sinh-thai" class="itinerary-content hidden space-y-4">
+                            <div class="p-4 rounded-2xl bg-teal-50 border border-teal-200">
+                                <div class="font-bold text-teal-900 text-sm mb-1"><i class="fa-solid fa-tree mr-1.5"></i> Chuỗi Suối Thác Xanh Mát Quanh Năm</div>
+                                <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                    Kết nối hành trình qua <strong>Suối A Lin</strong>, <strong>Suối Pâr Le</strong>, <strong>Thác A Nôr</strong> và <strong>Điểm sinh thái Căn Te</strong> – tận hưởng bầu không khí trong lành bậc nhất miền Trung.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-stone-100 border border-stone-300">
+                                <div class="font-bold text-stone-900 text-sm mb-1"><i class="fa-solid fa-flag mr-1.5"></i> Hành Trình Về Nguồn Lịch Sử</div>
+                                <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                    Dâng hương tại <strong>Sân bay A So</strong>, tìm hiểu dấu ấn lịch sử trên tuyến đường Hồ Chí Minh nhánh Tây huyền thoại.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Thẻ điểm nhấn trang web cá nhân -->
+                        <div class="mt-6 p-4 rounded-2xl bg-zeng-black text-amber-200 flex items-center justify-between gap-4">
+                            <div>
+                                <div class="text-xs uppercase tracking-wider text-amber-400 font-bold">Chia sẻ cổng thông tin di sản</div>
+                                <div class="font-mono text-sm text-white mt-0.5">https://disantruyenthongaluoi.net</div>
+                            </div>
+                            <button onclick="copyDomainLink()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-zeng-black font-bold text-xs shrink-0 transition cursor-pointer">
+                                <i class="fa-regular fa-copy mr-1"></i> Sao chép link
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cột Phải: Form Đăng Ký Tìm Hiểu & Học Nghề Cùng Nghệ Nhân A Lưới -->
+                    <div class="lg:col-span-6 bg-gradient-to-br from-zeng-black via-stone-900 to-red-950 text-white rounded-3xl p-6 sm:p-8 shadow-2xl border-2 border-zeng-gold">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400 text-amber-300 text-xs font-bold uppercase mb-3">
+                            <i class="fa-solid fa-feather-pointed"></i> Cổng Kết Nối Trực Tiếp
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-amber-300 mb-2">
+                            Đăng Ký Tìm Hiểu & Trải Nghiệm Cùng Nghệ Nhân
+                        </h3>
+                        <p class="text-xs sm:text-sm text-stone-300 mb-6">
+                            Điền thông tin bên dưới để đặt lịch gặp gỡ nghệ nhân dệt Zèng, nghệ nhân cồng chiêng hoặc đặt tour du lịch cộng đồng tại A Lưới.
+                        </p>
+
+                        <form id="artisan-register-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-amber-200 mb-1.5">Họ và tên của bạn *</label>
+                                    <input type="text" id="reg-name" required placeholder="VD: Nguyễn Văn An"
+                                           class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-amber-500/40 text-white placeholder-stone-400 text-sm focus:outline-none focus:border-amber-400">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-amber-200 mb-1.5">Số điện thoại / Zalo *</label>
+                                    <input type="tel" id="reg-phone" required placeholder="VD: 0912 345 678"
+                                           class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-amber-500/40 text-white placeholder-stone-400 text-sm focus:outline-none focus:border-amber-400">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-amber-200 mb-1.5">Chuyên đề trải nghiệm *</label>
+                                    <select id="reg-topic" class="w-full px-4 py-2.5 rounded-xl bg-stone-900 border border-amber-500/40 text-white text-sm focus:outline-none focus:border-amber-400">
+                                        <option value="Học dệt Zèng & đính hạt cườm cùng nghệ nhân Tà Ôi">Học dệt Zèng cùng nghệ nhân Tà Ôi</option>
+                                        <option value="Trải nghiệm đánh Cồng chiêng & múa A Za">Trải nghiệm đánh Cồng chiêng & múa A Za</option>
+                                        <option value="Tham quan Nhà dài & thưởng thức ẩm thực bản địa">Tham quan Nhà dài & ẩm thực bản địa</option>
+                                        <option value="Tour Du lịch sinh thái & Di tích lịch sử A Lưới">Tour Du lịch sinh thái & Lịch sử</option>
+                                        <option value="Đặt phòng Homestay cộng đồng A Lưới">Đặt phòng Homestay cộng đồng A Lưới</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-amber-200 mb-1.5">Ngày dự kiến tham gia *</label>
+                                    <input type="date" id="reg-date" required
+                                           class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-amber-500/40 text-white text-sm focus:outline-none focus:border-amber-400">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-amber-200 mb-1.5">Lời nhắn hoặc yêu cầu riêng cho nghệ nhân</label>
+                                <textarea id="reg-note" rows="2" placeholder="Số lượng thành viên tham gia, nhu cầu tìm hiểu chuyên sâu..."
+                                          class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-amber-500/40 text-white placeholder-stone-400 text-sm focus:outline-none focus:border-amber-400"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-zeng-red via-red-600 to-amber-600 hover:from-red-600 hover:to-amber-500 text-white font-bold text-base shadow-lg border border-amber-300/50 transition cursor-pointer flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Gửi Đăng Ký Kết Nối Nghệ Nhân</span>
+                            </button>
+                        </form>
+
+                        <!-- Khu vực hiển thị xác nhận & danh sách đã đăng ký -->
+                        <div id="registration-feedback" class="hidden mt-5 p-4 rounded-2xl bg-emerald-950/90 border border-emerald-400 text-emerald-100 text-sm">
+                            <!-- Nội dung cập nhật qua JS -->
+                        </div>
+
+                        <div id="registered-list-wrapper" class="mt-5 pt-4 border-t border-white/15">
+                            <div class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-2">
+                                <i class="fa-solid fa-list-check mr-1"></i> Lịch hẹn trải nghiệm mới ghi nhận:
+                            </div>
+                            <ul id="registered-list" class="space-y-2 text-xs text-stone-300 max-h-36 overflow-y-auto pr-1">
+                                <li class="bg-white/5 px-3 py-2 rounded-lg flex items-center justify-between">
+                                    <span><strong>Trần Minh Quân</strong> • Học dệt Zèng cùng nghệ nhân Tà Ôi</span>
+                                    <span class="text-emerald-400 font-semibold">Đã xác nhận</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dải phân cách thổ cẩm Zèng -->
+        <div class="zeng-divider"></div>
+
+        <!-- ===================================================================== -->
+        <!-- FOOTER CHÂN TRANG                                                     -->
+        <!-- ===================================================================== -->
+        <footer class="bg-zeng-black text-stone-300 py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-stone-800">
+                    <div>
+                        <div class="font-serif text-xl font-bold text-amber-400 mb-2">
+                            MIỀN DI SẢN VĂN HÓA A LƯỚI
+                        </div>
+                        <p class="text-xs sm:text-sm text-stone-400 leading-relaxed mb-3">
+                            Dự án gìn giữ, tôn vinh và lan tỏa các giá trị di sản văn hóa vật thể, phi vật thể, thiên nhiên sinh thái và lịch sử hào hùng của đồng bào các dân tộc huyện A Lưới, tỉnh Thừa Thiên Huế.
+                        </p>
+                        <div class="inline-block font-mono text-xs bg-stone-900 border border-amber-500/40 text-amber-300 px-3 py-1.5 rounded-lg">
+                            https://disantruyenthongaluoi.net
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="font-serif font-bold text-white text-base mb-3">Danh Mục Di Sản</h4>
+                        <ul class="space-y-2 text-xs sm:text-sm">
+                            <li><a href="#nha-dai" class="hover:text-amber-400 transition">• Kiến trúc Nhà Dài Truyền Thống</a></li>
+                            <li><a href="#cong-chieng" class="hover:text-amber-400 transition">• Không gian Văn hóa Cồng Chiêng</a></li>
+                            <li><a href="#det-zeng" class="hover:text-amber-400 transition">• Nghệ thuật Dệt Thổ Cẩm Zèng</a></li>
+                            <li><a href="#du-lich-lich-su" class="hover:text-amber-400 transition">• Du lịch Sinh thái & Di tích Lịch sử</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="font-serif font-bold text-white text-base mb-3">Kết Nối Cộng Đồng</h4>
+                        <p class="text-xs sm:text-sm text-stone-400 leading-relaxed mb-3">
+                            Chung tay bảo tồn bản sắc văn hóa Tà Ôi, Cơ Tu, Pa Cô — đưa du lịch cộng đồng A Lưới phát triển bền vững.
+                        </p>
+                        <a href="#trai-nghiem-nghe-nhan" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-zeng-red hover:bg-red-700 text-white text-xs font-bold transition">
+                            <i class="fa-solid fa-calendar-check"></i> Đăng ký trải nghiệm ngay
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-2">
+                    <p>© 2026 Miền Di Sản Văn Hóa và Gìn Giữ Truyền Thống A Lưới (<span class="text-amber-400">disantruyenthongaluoi.net</span>). Bản quyền thuộc về chủ sở hữu dự án.</p>
+                    <p>Thiết kế mang đậm họa tiết Thổ Cẩm Zèng truyền thống A Lưới.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL LIGHTBOX PHÓNG TO HÌNH ẢNH KÈM CHÚ THÍCH Ý NGHĨA                -->
+    <!-- ===================================================================== -->
+    <div id="image-lightbox" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox(event)">
+        <div class="relative max-w-4xl w-full bg-zeng-black border-2 border-amber-500/70 rounded-2xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-zeng-red hover:bg-red-600 text-white flex items-center justify-center text-lg shadow-lg cursor-pointer" aria-label="Đóng">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="bg-black flex items-center justify-center max-h-[72vh] overflow-hidden">
+                <img id="lightbox-img" src="" alt="" class="max-h-[72vh] w-auto object-contain">
+            </div>
+            <div class="p-5 bg-gradient-to-r from-zeng-black via-red-950/60 to-zeng-black border-t border-amber-500/40">
+                <h4 id="lightbox-title" class="font-serif text-lg font-bold text-amber-300 mb-1"></h4>
+                <p id="lightbox-caption" class="text-sm text-stone-200 leading-relaxed"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hộp thông báo Toast nổi thay thế alert() -->
+    <div id="toast-message" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-zeng-black text-white border-l-4 border-amber-400 px-4 py-3 rounded-xl shadow-2xl text-sm flex items-center gap-3">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span id="toast-text"></span>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT XỬ LÝ TƯƠNG TÁC, UPLOAD ẢNH BÌA, CỒNG CHIÊNG & FORM        -->
+    <!-- ===================================================================== -->
+    <script>
+        // 1. Toggle Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // Đóng menu mobile khi click chọn mục
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // 2. Xử lý tải ảnh bìa từ máy tính cá nhân của người dùng lên làm phông nền Hero
+        const customHeroUpload = document.getElementById('custom-hero-upload');
+        const heroBgImage = document.getElementById('hero-bg-image');
+        const uploadStatusText = document.getElementById('upload-status-text');
+
+        customHeroUpload.addEventListener('change', function(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    heroBgImage.src = e.target.result;
+                    heroBgImage.classList.remove('opacity-55');
+                    heroBgImage.classList.add('opacity-70');
+                    uploadStatusText.textContent = 'Đã ghép ảnh bìa: ' + file.name;
+                    showToast('Đã cập nhật phông nền trang chủ từ ảnh của bạn!');
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // 3. Mô phỏng âm thanh Cồng Chiêng A Lưới bằng Tone.js
+        let gongSynth = null;
+        async function playGongSound(type, btnElement) {
+            try {
+                await Tone.start();
+                if (!gongSynth) {
+                    gongSynth = new Tone.MetalSynth({
+                        frequency: 110,
+                        envelope: { attack: 0.005, decay: 2.8, release: 1.5 },
+                        harmonicity: 3.1,
+                        modulationIndex: 16,
+                        resonance: 2200,
+                        octaves: 1.2
+                    }).toDestination();
+                }
+
+                // Hiệu ứng rung mặt chiêng
+                btnElement.classList.remove('gong-active');
+                void btnElement.offsetWidth;
+                btnElement.classList.add('gong-active');
+
+                if (type === 'deep') {
+                    gongSynth.frequency.value = 98; // Tiếng chiêng cái trầm hùng
+                    gongSynth.triggerAttackRelease("C2", "2n");
+                    showToast('Âm vang Chiêng Cái trầm hùng vang vọng núi rừng A Lưới!');
+                } else {
+                    gongSynth.frequency.value = 165; // Tiếng chiêng con ngân vang
+                    gongSynth.triggerAttackRelease("G2", "4n");
+                    showToast('Tiếng Chiêng Con rộn ràng hòa nhịp lễ hội bản làng!');
+                }
+            } catch (err) {
+                console.log('Audio context notice:', err);
+            }
+        }
+
+        // 4. Chuyển đổi Tab Lịch trình trải nghiệm
+        function switchItinerary(tabId, clickedBtn) {
+            document.querySelectorAll('.itinerary-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById(tabId).classList.remove('hidden');
+
+            document.querySelectorAll('.itinerary-tab').forEach(btn => {
+                btn.classList.remove('bg-zeng-red', 'text-white', 'shadow');
+                btn.classList.add('bg-stone-100', 'text-stone-700');
+            });
+            clickedBtn.classList.remove('bg-stone-100', 'text-stone-700');
+            clickedBtn.classList.add('bg-zeng-red', 'text-white', 'shadow');
+        }
+
+        // 5. Sao chép tên miền trang web
+        function copyDomainLink() {
+            const tempInput = document.createElement('input');
+            tempInput.value = 'https://disantruyenthongaluoi.net';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('Đã sao chép tên miền: https://disantruyenthongaluoi.net');
+        }
+
+        // 6. Xử lý Form Đăng Ký Tìm Hiểu & Học Nghề Cùng Nghệ Nhân
+        const registerForm = document.getElementById('artisan-register-form');
+        const feedbackBox = document.getElementById('registration-feedback');
+        const registeredList = document.getElementById('registered-list');
+
+        // Đặt ngày mặc định là ngày mai
+        const dateInput = document.getElementById('reg-date');
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        dateInput.value = tomorrow.toISOString().split('T')[0];
+
+        registerForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('reg-name').value.trim();
+            const phone = document.getElementById('reg-phone').value.trim();
+            const topic = document.getElementById('reg-topic').value;
+            const date = document.getElementById('reg-date').value;
+            const note = document.getElementById('reg-note').value.trim();
+
+            if (!name || !phone) return;
+
+            const regCode = 'ALUOI-' + Math.floor(1000 + Math.random() * 9000);
+
+            // Hiển thị thông báo xác nhận ngay trên giao diện
+            feedbackBox.classList.remove('hidden');
+            feedbackBox.innerHTML = `
+                <div class="font-bold text-emerald-300 text-base mb-1">
+                    <i class="fa-solid fa-circle-check mr-1.5"></i> Đăng Ký Thành Công! Mã hồ sơ: <span class="font-mono text-amber-300">${regCode}</span>
+                </div>
+                <p class="text-xs sm:text-sm text-stone-200 leading-relaxed">
+                    Cảm ơn <strong>${name}</strong> (${phone}) đã đăng ký chuyên đề <strong>"${topic}"</strong> vào ngày <strong>${date}</strong>. Ban quản lý <em>disantruyenthongaluoi.net</em> và nghệ nhân địa phương sẽ liên hệ xác nhận lịch đón tiếp bạn!
+                </p>
+            `;
+
+            // Thêm vào danh sách hiển thị trực tiếp
+            const li = document.createElement('li');
+            li.className = 'bg-emerald-900/40 border border-emerald-500/30 px-3 py-2 rounded-lg flex items-center justify-between gap-2';
+            li.innerHTML = `
+                <span><strong>${name}</strong> • ${topic} (${date})</span>
+                <span class="text-amber-300 font-mono font-bold shrink-0">${regCode}</span>
+            `;
+            registeredList.prepend(li);
+
+            showToast('Đã gửi đăng ký trải nghiệm cùng nghệ nhân thành công!');
+            registerForm.reset();
+            dateInput.value = tomorrow.toISOString().split('T')[0];
+        });
+
+        // 7. Lightbox Phóng To Ảnh & Xem Ý Nghĩa
+        const lightbox = document.getElementById('image-lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxTitle = document.getElementById('lightbox-title');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+
+        function openLightbox(imgElement) {
+            if (!imgElement) return;
+            lightboxImg.src = imgElement.src;
+            lightboxTitle.textContent = imgElement.alt || 'Di sản văn hóa A Lưới';
+            lightboxCaption.textContent = imgElement.getAttribute('data-caption') || imgElement.alt;
+            lightbox.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+                closeLightbox();
+            }
+        });
+
+        // 8. Hiển thị Toast thông báo nhẹ nhàng
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast-message');
+            const toastText = document.getElementById('toast-text');
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3800);
+        }
+    </script>
+</body>
+</html>
