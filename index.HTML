@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIEN DI SAN VAN HOA VA GIN GIU TRUYEN THONG A LUOI</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-dark: #091210;
+            --primary-red: #8B0000;
+            --accent-gold: #FFD700;
+            --accent-amber: #ff8c00;
+            --text-light: #f4f6f5;
+            --text-muted: #b0c4b1;
+            --card-bg: rgba(18, 32, 28, 0.85);
+            --border-zeng: #c29b38;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scrollbar-width: thin;
+            scrollbar-color: var(--accent-gold) var(--bg-dark);
+        }
+
+        body {
+            font-family: 'Plus Jakarta+ Sans', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-size: 13px; /* Cỡ chữ tổng thể nhỏ gọn */
+            line-height: 1.55;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* KHUNG VIỀN THỔ CẨM ZÈNG BAO QUANH TRANG WEB */
+        .zeng-border-frame {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 9999;
+            border: 12px solid transparent;
+            border-image: linear-gradient(135deg, #8B0000, #FFD700, #111e26, #b22222) 1;
+        }
+
+        /* CONTAINER CHÍNH */
+        .main-wrapper {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 20px 25px 60px 25px;
+            position: relative;
+        }
+
+        /* THANH ĐỊA CHỈ TRÌNH DUYỆT GIẢ LẬP */
+        .browser-bar {
+            background: #111a17;
+            border: 1px solid rgba(194, 155, 56, 0.3);
+            border-radius: 8px;
+            padding: 8px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+        .browser-dots {
+            display: flex;
+            gap: 6px;
+        }
+        .browser-dots span {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .dot-r { background: #ff5f56; }
+        .dot-y { background: #ffbd2e; }
+        .dot-g { background: #27c93f; }
+
+        .url-box {
+            background: #060c0a;
+            padding: 4px 16px;
+            border-radius: 4px;
+            color: var(--accent-gold);
+            font-size: 11.5px;
+            font-family: monospace;
+            border: 1px solid rgba(194,155,56,0.2);
+            flex-grow: 1;
+            margin: 0 15px;
+            text-align: center;
+            letter-spacing: 0.5px;
+        }
+
+        .copy-url-btn {
+            background: rgba(194,155,56,0.15);
+            border: 1px solid var(--accent-gold);
+            color: var(--accent-gold);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .copy-url-btn:hover {
+            background: var(--accent-gold);
+            color: #000;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 20, 17, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 10px 20px;
+            border-radius: 8px;
+            border-bottom: 2px solid var(--primary-red);
+            margin-bottom: 25px;
+            position: sticky;
+            top: 15px;
+            z-index: 1000;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+        .logo-area i {
+            font-size: 16px;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 18px;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 600;
+            transition: 0.2s;
+            text-transform: uppercase;
+        }
+        nav a:hover {
+            color: var(--accent-gold);
+            text-shadow: 0 0 8px rgba(255,215,0,0.4);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid var(--border-zeng);
+            margin-bottom: 35px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .hero-bg {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.45) contrast(1.1);
+            z-index: 1;
+            transition: background-image 0.5s ease;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(to bottom, rgba(5,15,12,0.6), rgba(9,18,15,0.85));
+            z-index: 2;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 900px;
+        }
+        .hero-badge {
+            background: var(--primary-red);
+            color: var(--accent-gold);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 12px;
+            border: 1px solid var(--accent-gold);
+        }
+        .hero-section h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--accent-gold);
+            margin-bottom: 12px;
+            line-height: 1.3;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+        }
+        .hero-section p {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .upload-bg-btn {
+            background: linear-gradient(135deg, #8B0000, #b22222);
+            color: #fff;
+            border: 1px solid var(--accent-gold);
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.2s;
+            box-shadow: 0 4px 12px rgba(139,0,0,0.4);
+        }
+        .upload-bg-btn:hover {
+            background: linear-gradient(135deg, #a00000, #d90000);
+            transform: translateY(-2px);
+        }
+        #bgFilePicker {
+            display: none;
+        }
+
+        /* SECTION STYLING */
+        .section-box {
+            background: var(--card-bg);
+            border: 1px solid rgba(194, 155, 56, 0.25);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+            position: relative;
+        }
+        .section-box::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 4px; height: 100%;
+            background: var(--accent-gold);
+            border-radius: 4px 0 0 4px;
+        }
+        .sec-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-transform: uppercase;
+        }
+        .sec-desc {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* IMAGE GRID & CARDS */
+        .img-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+        .img-card {
+            background: #0d1714;
+            border: 1px solid rgba(194, 155, 56, 0.2);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.2s, border-color 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+        .img-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-gold);
+        }
+        .img-wrap {
+            width: 100%;
+            height: 180px;
+            overflow: hidden;
+            position: relative;
+            background: #000;
+            cursor: pointer;
+        }
+        .img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .img-card:hover .img-wrap img {
+            transform: scale(1.05);
+        }
+        .img-caption {
+            padding: 12px;
+            font-size: 11.5px;
+            color: #d0ded5;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .img-caption strong {
+            color: var(--accent-gold);
+            font-size: 12px;
+            margin-bottom: 4px;
+            display: block;
+        }
+
+        /* CỒNG CHIÊNG INTERACTIVE PLAYER */
+        .gong-box {
+            background: rgba(139, 0, 0, 0.15);
+            border: 1px dashed var(--primary-red);
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .gong-box h4 {
+            font-size: 12px;
+            color: var(--accent-gold);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .gong-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .gong-btn {
+            background: #150505;
+            border: 1px solid var(--accent-gold);
+            color: var(--accent-gold);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .gong-btn:hover {
+            background: var(--accent-gold);
+            color: #000;
+        }
+
+        /* EXPANDED SECTION & REGISTRATION FORM */
+        .experience-box {
+            background: linear-gradient(135deg, rgba(20,35,30,0.95), rgba(40,15,15,0.95));
+            border: 2px solid var(--accent-gold);
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 35px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .form-group label {
+            font-size: 11px;
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+        .form-group input, .form-group select {
+            background: #08110f;
+            border: 1px solid rgba(194, 155, 56, 0.4);
+            border-radius: 6px;
+            padding: 8px 12px;
+            color: #fff;
+            font-size: 11.5px;
+        }
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--accent-gold);
+            box-shadow: 0 0 8px rgba(255,215,0,0.3);
+        }
+        .submit-btn {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, var(--accent-gold), #e6be00);
+            color: #000;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: 0.2s;
+            margin-top: 5px;
+        }
+        .submit-btn:hover {
+            background: #fff;
+            box-shadow: 0 0 12px rgba(255,215,0,0.6);
+        }
+
+        /* SUCCESS MODAL / TICKET */
+        #successModal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 10000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .modal-card {
+            background: #0d1e18;
+            border: 2px solid var(--accent-gold);
+            border-radius: 12px;
+            padding: 25px;
+            max-width: 450px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+        }
+        .modal-card h3 {
+            color: var(--accent-gold);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .modal-card p {
+            font-size: 11.5px;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+        }
+        .ticket-info {
+            background: rgba(0,0,0,0.4);
+            border: 1px dashed rgba(194,155,56,0.5);
+            border-radius: 6px;
+            padding: 12px;
+            text-align: left;
+            margin-bottom: 20px;
+            font-size: 11px;
+        }
+        .ticket-info p {
+            margin-bottom: 6px;
+            color: #fff;
+        }
+        .close-modal-btn {
+            background: var(--primary-red);
+            color: #fff;
+            border: 1px solid var(--accent-gold);
+            padding: 6px 16px;
+            border-radius: 6px;
+            font-size: 11px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(194,155,56,0.2);
+            color: var(--text-muted);
+            font-size: 11px;
+        }
+        footer span {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        /* LIGHTBOX IMAGE ZOOM */
+        #lightbox {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 10001;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+        #lightbox img {
+            max-width: 90%;
+            max-height: 85vh;
+            border: 2px solid var(--accent-gold);
+            border-radius: 8px;
+        }
+        #lightbox span {
+            position: absolute;
+            top: 20px; right: 30px;
+            color: #fff;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        @media(max-width: 768px) {
+            nav ul { display: none; }
+            .hero-section h1 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- KHUNG VIỀN HỌA TIẾT ZÈNG A LƯỚI -->
+    <div class="zeng-border-frame"></div>
+
+    <div class="main-wrapper">
+
+        <!-- THANH ĐỊA CHỈ TRÌNH DUYỆT GIẢ LẬP -->
+        <div class="browser-bar">
+            <div class="browser-dots">
+                <span class="dot-r"></span>
+                <span class="dot-y"></span>
+                <span class="dot-g"></span>
+            </div>
+            <div class="url-box" id="urlText">https://disantruyenthongaluoi.net</div>
+            <button class="copy-url-btn" onclick="copyDomain()"><i class="fas fa-copy"></i> Sao chép</button>
+        </div>
+
+        <!-- HEADER ĐIỀU HƯỚNG -->
+        <header>
+            <div class="logo-area">
+                <i class="fas fa-feather-alt" style="color:var(--accent-gold);"></i> DI SẢN A LƯỚI
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#nhadai">Nhà Dài</a></li>
+                    <li><a href="#congchieng">Cồng Chiêng</a></li>
+                    <li><a href="#zeng">Dệt Zèng</a></li>
+                    <li><a href="#dulich">Du Lịch & Lịch Sử</a></li>
+                    <li><a href="#trainghiem">Trải Nghiệm</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- HERO SECTION (PHẦN BÌA CHÍNH) -->
+        <div class="hero-section" id="heroContainer">
+            <div class="hero-bg" id="heroBg" style="background-image: url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=1600&auto=format&fit=crop');"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fas fa-shield-alt"></i> Cổng thông tin chính thức</span>
+                <h1>MIEN DI SAN VAN HOA VA GIN GIU TRUYEN THONG A LUOI</h1>
+                <p>Nơi lưu giữ hồn thiêng đại ngàn, hội tụ bản sắc văn hóa truyền thống độc đáo của đồng bào các dân tộc Pa Cô, Tà Ôi, K Tu, Cơ Tu tại huyện miền núi A Lưới, Thừa Thiên Huế.</p>
+                <button class="upload-bg-btn" onclick="document.getElementById('bgFilePicker').click()">
+                    <i class="fas fa-camera"></i> Đổi ảnh bìa của bạn (Chọn từ máy)
+                </button>
+                <input type="file" id="bgFilePicker" accept="image/*" onchange="changeHeroBackground(event)">
+            </div>
+        </div>
+
+        <!-- PHẦN 1: NHÀ DÀI -->
+        <section class="section-box" id="nhadai">
+            <div class="sec-title"><i class="fas fa-home"></i> PHẦN 1: NHÀ DÀI TRUYỀN THỐNG A LƯỚI</div>
+            <div class="sec-desc">
+                Kiến trúc nhà dài truyền thống của đồng bào các dân tộc thiểu số A Lưới là không gian sinh hoạt cộng đồng linh thiêng, gắn kết các thế hệ trong dòng tộc. Nhà dài thường được lợp mái tranh đặc trưng, cột gỗ vững chắc, thể hiện sự đoàn kết, đùm bọc và sức sống bền bỉ giữa đại ngàn Trường Sơn.
+            </div>
+            <div class="img-grid">
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdUSmtyqa4dK6ZlhvOvrapSUWBIXLWH10yOBETzFqcix0OkJOJ-kIhE6NVl3Oj_tUnZ6zeixYUzXgcM_YC7QE-09YyEC0J-nv96-U6E-ADBi-HmGO8hl2kUxBvMoW4Rw5l9lyrN9wh37Ew5SwqB5g?key=akZaS_KDwIeXuho5zOHb-Q" alt="Nhà dài 1">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Không gian nhà dài nguyên bản</strong>
+                        <span>Kiến trúc gỗ nứa vững chãi giữa núi rừng, nơi diễn ra các sinh hoạt văn hóa lớn của buôn làng.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://media.vov.vn/sites/default/files/styles/large_watermark/public/2026-08/nha_moong_2_20260805132957.jpg" alt="Nhà Moong A Lưới">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Kiến trúc nhà Moong độc đáo</strong>
+                        <span>Biểu tượng kiến trúc nhà sàn truyền thống được gìn giữ qua nhiều thế hệ tại A Lưới.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://media-cdn-v2.laodong.vn/Storage/newsportal/2019/1/10/651285/49589713_20650216935.jpg" alt="Sinh hoạt nhà dài">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Sinh hoạt cộng đồng dưới mái nhà dài</strong>
+                        <span>Nơi gắn kết tình cảm làng bản, truyền dạy các phong tục tập quán tốt đẹp cho con cháu.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHẦN 2: CỒNG CHIÊNG -->
+        <section class="section-box" id="congchieng">
+            <div class="sec-title"><i class="fas fa-music"></i> PHẦN 2: DI SẢN CỒNG CHIÊNG</div>
+            <div class="sec-desc">
+                Âm vang đại ngàn và tiếng cồng chiêng ngân vang từ ngàn đời trong văn hóa của đồng bào các dân tộc A Lưới. Cồng chiêng không chỉ là nhạc cụ thiêng liêng kết nối thần linh và con người, mà còn là linh hồn trong các lễ hội mừng lúa mới, lễ cúng da ga, và các nghi thức sinh hoạt cộng đồng quan trọng.
+            </div>
+            <div class="img-grid">
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://media.vov.vn/sites/default/files/styles/large_watermark/public/2023-11/cac_loai_nhac_cu_truyen_thong_duoc_dong_bao_vung_cao_a_luoi_duoc_suu_tam_bao_ton.jpg" alt="Nhạc cụ truyền thống">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Sưu tầm & bảo tồn nhạc cụ</strong>
+                        <span>Các loại cồng, chiêng và nhạc cụ tre nứa được đồng bào gìn giữ nguyên vẹn giá trị lịch sử.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://media.vov.vn/sites/default/files/styles/large_watermark/public/2023-11/ca_nguoi_cao_tuoi_va_lop_tre_tham_gia_bao_ton_van_hoa_truyen_thong.jpg" alt="Truyền dạy cồng chiêng">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Truyền lửa từ cao niên đến thế hệ trẻ</strong>
+                        <span>Các nghệ nhân lớn tuổi tận tâm hướng dẫn con cháu nhịp chiêng truyền thống của dân tộc mình.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://vnn.1cdn.vn/2023/11/07/uploads-2023-th-c3-a1ng-205-ng-c3-a0y_23-anh-untitled-20folder-201-36-20s.jpg" alt="Diễn tấu cồng chiêng">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Đội cồng chiêng cộng đồng</strong>
+                        <span>Khoảnh khắc hòa tấu cồng chiêng rộn ràng trong các ngày hội văn hóa lớn tại địa phương.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://cdn.daidoanket.vn/w1200/uploaded/images/2025/12/10/2293014d-05ec-4041-bf42-2247728e1cac.jpg.avif" alt="Nhạc cụ đại ngàn">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Hòa tấu nhạc cụ tre nứa & cồng chiêng</strong>
+                        <span>Sự kết hợp tinh tế giữa âm thanh kim loại của chiêng và tiếng khèn, tơ rung của núi rừng.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GÓC ÂM THANH CỒNG CHIÊNG TƯƠNG TÁC -->
+            <div class="gong-box">
+                <h4><i class="fas fa-drum"></i> Trải nghiệm âm thanh cồng chiêng trực tuyến</h4>
+                <div class="gong-buttons">
+                    <button class="gong-btn" onclick="playGongSound('Cồng Cái')"><i class="fas fa-volume-up"></i> Gõ Cồng Cái (Trầm hùng)</button>
+                    <button class="gong-btn" onclick="playGongSound('Chiêng Trung')"><i class="fas fa-volume-up"></i> Gõ Chiêng Trung (Rộn ràng)</button>
+                    <button class="gong-btn" onclick="playGongSound('Chiêng Con')"><i class="fas fa-volume-up"></i> Gõ Chiêng Con (Vui tươi)</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHẦN 3: ZÈNG TRUYỀN THỐNG A LƯỚI -->
+        <section class="section-box" id="zeng">
+            <div class="sec-title"><i class="fas fa-palette"></i> PHẦN 3: ZÈNG TRUYỀN THỐNG A LƯỚI</div>
+            <div class="sec-desc">
+                Nghệ thuật dệt Zèng truyền thống của đồng bào dân tộc Tà Ôi tại A Lưới đã được công nhận là Di sản văn hóa phi vật thể quốc gia. Từng sợi chỉ pha màu tự nhiên kết hợp hạt cườm lấp lánh kể câu chuyện về lòng biết ơn thiên nhiên, tình yêu đôi lứa và sự khéo léo tuyệt mỹ của người phụ nữ vùng cao.
+            </div>
+            <div class="img-grid">
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://imgcdn.tapchicongthuong.vn/thumb/w_1920/tcct-media/23/8/14/det-dzeng-a-luoi-di-san-phi-vat-the-quoc-gia_64d9971b90d1d.jpg" alt="Dệt Zèng A Lưới">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Nghệ thuật dệt Zèng di sản quốc gia</strong>
+                        <span>Ý nghĩa: Tôn vinh đôi bàn tay khéo léo và sự kiên nhẫn của người phụ nữ A Lưới trong việc gìn giữ tinh hoa nghề dệt thủ công lâu đời.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://tapchivietnamhuongsac.vn/stores/news_dataimages/2026/032026/19/14/420260319144909.webp?rt=20260319144909" alt="Khung dệt zèng">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Bên khung dệt truyền thống</strong>
+                        <span>Ý nghĩa: Thể hiện không gian lao động miệt mài, nơi từng đường chỉ ngang dọc kết tinh tâm huyết và bản sắc văn hóa tộc người.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://media-cdn-v2.laodong.vn/storage/newsportal/2022/12/14/1127373/Det-Zeng-3.jpg" alt="Hoa văn zèng tinh xảo">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Họa tiết hạt cườm trên nền Zèng</strong>
+                        <span>Ý nghĩa: Các hạt cườm được đính thủ công tỉ mỉ tạo điểm nhấn lấp lánh, tượng trưng cho những vì sao và ước vọng về cuộc sống ấm no.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://media-cdn-v2.laodong.vn/Storage/NewsPortal/2022/12/14/1127373/Det-Zeng-2.jpg" alt="Sản phẩm zèng phong phú">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Sản phẩm thổ cẩm đa dạng sắc màu</strong>
+                        <span>Ý nghĩa: Trưng bày các tấm thổ cẩm với gam màu rực rỡ đặc trưng (đỏ, vàng, đen, trắng), phục vụ trang phục lễ hội và đời sống.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://icdn.dantri.com.vn/thumb_w/1280/2019/05/15/minh-hanh-11-1557912560931.jpg" alt="Thời trang Zèng A Lưới">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Trang phục cách tân từ thổ cẩm Zèng</strong>
+                        <span>Ý nghĩa: Đưa di sản Zèng vươn xa vào đời sống hiện đại và các sàn diễn thời trang lớn, khẳng định sức sống đương đại bền bỉ.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHẦN 4: DU LỊCH VÀ LỊCH SỬ A LƯỚI -->
+        <section class="section-box" id="dulich">
+            <div class="sec-title"><i class="fas fa-map-marked-alt"></i> PHẦN 4: DU LỊCH SINH THÁI, LỊCH SỬ & HOMESTAY A LƯỚI</div>
+            <div class="sec-desc">
+                A Lưới không chỉ giàu truyền thống văn hóa mà còn sở hữu thiên nhiên hoang sơ tuyệt đẹp với các điểm du lịch sinh thái nổi tiếng như suối Pâr Le, thác A Nôr, suối A Lin, Căn Te; các di tích lịch sử hào hùng như Sân bay A So, Đồi A Bia, cùng hệ thống homestay cộng đồng ấm cúng đón chào du khách khám phá.
+            </div>
+            <div class="img-grid">
+                <!-- Du lịch sinh thái -->
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://khamphahue.com.vn/Portals/0/KhamPhaHue_ThiHTH/DuLichALuoi/KhamPhaHue_DuLichALuoi2.jpg" alt="Suối thác A Lưới">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Suối thác sinh thái hoang sơ</strong>
+                        <span>Khám phá vẻ đẹp trong trẻo của các dòng suối, thác nước tự nhiên mát lạnh giữa đại ngàn A Lưới.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://khamphahue.com.vn/Portals/0/KhamPhaHue_ThiHTH/DuLichALuoi/KhamPhaHue_DuLichALuoi13.jpg" alt="Du lịch cộng đồng A Lưới">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Hoạt động du lịch cộng đồng</strong>
+                        <span>Trải nghiệm không gian văn hóa bản địa, thưởng thức ẩm thực truyền thống cùng đồng bào.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://tourdanangcity.vn/wp-content/uploads/2024/01/suoi-alin-9.jpg" alt="Suối A Lin">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Khu du lịch sinh thái Suối A Lin</strong>
+                        <span>Điểm dừng chân lý tưởng để hòa mình vào thiên nhiên xanh mát và không khí trong lành.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://khamphahue.com.vn/Portals/0/DuLich/DiemThamQuan/DiemDuLichSinhThaiCanTe/DuLichCongDong_DiemDuLichSinhThai_Can-te-2-Huong-Phong-a-Luoi_1.jpg?ver=2025-05-12-153946-580" alt="Suối Căn Te">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Du lịch sinh thái Căn Te (Hướng Phong)</strong>
+                        <span>Trải nghiệm không gian sinh thái cộng đồng đặc sắc bên dòng suối Căn Te hiền hòa.</span>
+                    </div>
+                </div>
+
+                <!-- Di tích lịch sử (Sân bay A So) -->
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://huesmiletravel.com.vn/wp-content/uploads/2025/09/San-bay-A-So.jpg" alt="Sân bay A So">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Di tích lịch sử Sân bay A So</strong>
+                        <span>Dấu ấn lịch sử hào hùng trong kháng chiến, nay là điểm đến giáo dục truyền thống cách mạng thiêng liêng.</span>
+                    </div>
+                </div>
+
+                <!-- Homestay A Lưới -->
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://media-cdn-v2.laodong.vn/storage/newsportal/2023/10/6/1251188/Homestay-Cua-Nguoi-T-01.jpg" alt="Homestay A Lưới 1">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Homestay nhà sàn truyền thống</strong>
+                        <span>Trải nghiệm lưu trú ấm cúng tại các homestay chuẩn cộng đồng do chính đồng bào bản địa vận hành.</span>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <div class="img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="https://ohdidi.vn/uploads/static/HOMES/hue/ngoc_tram_homestay/ngoc_tram_homestay_1.jpg" alt="Homestay A Lưới 2">
+                    </div>
+                    <div class="img-caption">
+                        <strong>Không gian Homestay nghỉ dưỡng</strong>
+                        <span>Tận hưởng sự yên bình, mộc mạc và hiếu khách tại các điểm homestay xinh đẹp ở A Lưới.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHẦN BỔ SUNG: TRẢI NGHIỆM & ĐĂNG KÝ VỚI NGHỆ NHÂN -->
+        <section class="experience-box" id="trainghiem">
+            <div class="sec-title"><i class="fas id-card"></i> GÓC TRẢI NGHIỆM & ĐĂNG KÝ CÙNG NGHỆ NHÂN</div>
+            <div class="sec-desc">
+                Muốn tìm hiểu sâu hơn về văn hóa A Lưới hoặc trực tiếp trải nghiệm dệt Zèng, đánh cồng chiêng và nghe kể khan cùng các nghệ nhân ưu tú? Hãy đăng ký ngay thông tin bên dưới để nhận mã xác nhận tham gia hành trình về miền di sản!
+            </div>
+            
+            <form id="regForm" onsubmit="handleRegistration(event)">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="userName">Họ và tên của bạn:</label>
+                        <input type="text" id="userName" required placeholder="Nhập họ và tên...">
+                    </div>
+                    <div class="form-group">
+                        <label for="userPhone">Số điện thoại / Zalo:</label>
+                        <input type="text" id="userPhone" required placeholder="Nhập số điện thoại...">
+                    </div>
+                    <div class="form-group">
+                        <label for="expTopic">Chọn nội dung muốn trải nghiệm:</label>
+                        <select id="expTopic">
+                            <option value="Học dệt Zèng cùng nghệ nhân">Học dệt Zèng cùng nghệ nhân</option>
+                            <option value="Thực hành diễn tấu Cồng Chiêng">Thực hành diễn tấu Cồng Chiêng</option>
+                            <option value="Khám phá Nhà Dài & Thưởng thức ẩm thực">Khám phá Nhà Dài & Thưởng thức ẩm thực</option>
+                            <option value="Tour du lịch sinh thái & Lịch sử A Lưới">Tour du lịch sinh thái & Lịch sử A Lưới</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="expDate">Dự kiến thời gian:</label>
+                        <input type="date" id="expDate" required>
+                    </div>
+                    <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Gửi đăng ký trải nghiệm</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- CHÂN TRANG (FOOTER) -->
+        <footer>
+            <p>Trang web thuộc dự án: <span>MIEN DI SAN VAN HOA VA GIN GIU TRUYEN THONG A LUOI</span></p>
+            <p>Tên miền chính thức: <a href="https://disantruyenthongaluoi.net" style="color:var(--accent-gold); text-decoration:none;">https://disantruyenthongaluoi.net</a></p>
+            <p style="margin-top: 8px; font-size: 10px; color: #789082;">© 2026 Bản quyền bảo lưu | Thiết kế dành riêng cho không gian di sản A Lưới</p>
+        </footer>
+
+    </div>
+
+    <!-- MODAL HIỂN THỊ VÉ / XÁC NHẬN ĐĂNG KÝ -->
+    <div id="successModal">
+        <div class="modal-card">
+            <h3><i class="fas fa-check-circle" style="color:#27c93f;"></i> Đăng Ký Thành Công!</h3>
+            <p>Cảm ơn bạn đã đăng ký tham gia khám phá văn hóa A Lưới. Dưới đây là phiếu xác nhận điện tử của bạn:</p>
+            <div class="ticket-info" id="ticketDetails">
+                <!-- Nội dung vé động -->
+            </div>
+            <button class="close-modal-btn" onclick="closeModal()">Đóng lại</button>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX XEM ẢNH PHÓNG TO -->
+    <div id="lightbox" onclick="closeLightbox()">
+        <span onclick="closeLightbox()">&times;</span>
+        <img id="lightboxImg" src="" alt="Zoom Image">
+    </div>
+
+    <!-- JAVASCRIPT TƯƠNG TÁC -->
+    <script>
+        // Sao chép tên miền
+        function copyDomain() {
+            navigator.clipboard.writeText("https://disantruyenthongaluoi.net");
+            alert("Đã sao chép tên miền: https://disantruyenthongaluoi.net");
+        }
+
+        // Đổi ảnh bìa từ tệp máy tính
+        function changeHeroBackground(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    document.getElementById('heroBg').style.backgroundImage = `url('${e.target.result}')`;
+                    alert("Đã cập nhật ảnh nền trang chủ thành công!");
+                }
+                reader.readAsDataURL(file);
+            }
+        }
+
+        // Mô phỏng âm thanh Cồng Chiêng
+        function playGongSound(gongName) {
+            alert(`Đang ngân vang âm thanh: ${gongName} - Âm vang núi rừng A Lưới gọi mời!`);
+            // Có thể tích hợp Web Audio API phát chuông ngân nếu cần
+            const ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(120, ctx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(40, ctx.currentTime + 1.5);
+            gain.gain.setValueAtTime(0.5, ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 1.5);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start();
+            osc.stop(ctx.currentTime + 1.5);
+        }
+
+        // Lightbox phóng to ảnh
+        function openLightbox(imgSrc) {
+            document.getElementById('lightboxImg').src = imgSrc;
+            document.getElementById('lightbox').style.display = 'flex';
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+
+        // Xử lý form đăng ký
+        function handleRegistration(e) {
+            e.preventDefault();
+            const name = document.getElementById('userName').value;
+            const phone = document.getElementById('userPhone').value;
+            const topic = document.getElementById('expTopic').value;
+            const date = document.getElementById('expDate').value;
+            const randomCode = 'AL-' + Math.floor(1000 + Math.random() * 9000);
+
+            const ticketHTML = `
+                <p><strong>Mã vé xác nhận:</strong> <span style="color:var(--accent-gold);">${randomCode}</span></p>
+                <p><strong>Họ và tên:</strong> ${name}</p>
+                <p><strong>Điện thoại:</strong> ${phone}</p>
+                <p><strong>Nội dung:</strong> ${topic}</p>
+                <p><strong>Thời gian:</strong> ${date}</p>
+                <p style="margin-top:8px; font-size:10.5px; color:#a3c1ad;">Ban quản lý di sản A Lưới sẽ liên hệ với bạn qua số điện thoại để xác nhận lịch trình chi tiết.</p>
+            `;
+
+            document.getElementById('ticketDetails').innerHTML = ticketHTML;
+            document.getElementById('successModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('successModal').style.display = 'none';
+            document.getElementById('regForm').reset();
+        }
+    </script>
+</body>
+</html>
